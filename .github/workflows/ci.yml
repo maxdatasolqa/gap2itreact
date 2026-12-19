@@ -1,0 +1,37 @@
+name: Build gap2itreact
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-run:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint code
+        run: npm run lint
+
+      - name: Build React app
+        run: npm run build
+
+      - name: Run React app (verify startup)
+        run: |
+          npx vite preview --port 4173 &
+          SERVER_PID=$!
+          curl -f --retry 10 --retry-delay 1 --retry-connrefused http://localhost:4173 || exit 1
+          kill $SERVER_PID
