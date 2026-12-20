@@ -51,22 +51,72 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Test suite status
-        run: echo 'Cypress tests not implemented yet. This job does not certify UI quality.'
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Download built dist artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: temp-dist-${{ github.sha }}
+          path: dist/
+      - name: Run Cypress tests against preview server
+        uses: cypress-io/github-action@v6
+        with:
+          build: ""
+          start: npx vite preview --host 127.0.0.1 --port 4173 --strictPort
+          wait-on: "http://127.0.0.1:4173"
 
   test-axe:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Test suite status
-        run: echo 'Axe tests not implemented yet. This job does not certify WCAG conformance.'
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Download built dist artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: temp-dist-${{ github.sha }}
+          path: dist/
+      - name: Run Axe accessibility test
+        run: npx playwright test tests/accessibility.spec.ts
 
   test-playwright:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Test suite status
-        run: echo 'Playwright E2E tests not implemented yet. This job does not certify browser behaviour.'
+      - name: Checkout code
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Download built dist artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: temp-dist-${{ github.sha }}
+          path: dist/
+      - name: Run Playwright homepage test
+        run: npx playwright test tests/home.spec.ts
 
   package-verified-build:
     needs: [build, test-cypress, test-axe, test-playwright]
@@ -82,7 +132,7 @@ jobs:
           test -s dist/index.html
           test -s dist/assets/css/site.css
           test -s dist/assets/img/founder-max.jpg
-      - name: Promote build artifact (test suites pending)
+      - name: Promote verified build artifact
         uses: actions/upload-artifact@v4
         with:
           name: react-dist-${{ github.sha }}
