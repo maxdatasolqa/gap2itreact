@@ -68,9 +68,9 @@ jobs:
       - name: Run Cypress tests against preview server
         uses: cypress-io/github-action@v6
         with:
-          build: ""
+          install: false
           start: npx vite preview --host 127.0.0.1 --port 4173 --strictPort
-          wait-on: "http-get://127.0.0.1:4173"
+          wait-on: curl --fail --retry 10 --retry-delay 1 --retry-connrefused http://127.0.0
 
   test-axe:
     needs: build
