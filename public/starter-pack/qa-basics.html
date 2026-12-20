@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="What Systems Testers (QA) actually do at work — explained in plain English with real examples. A calm, practical introduction inside the free GAP2IT Starter Pack.">
+ <title>QA Basics — What Systems Testers Actually Do | GAP2IT Starter Pack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Nav ── -->
+<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Starter Pack navigation">
+  <div class="container-wide d-flex align-items-center justify-content-between w-100">
+    <a class="navbar-brand me-4" href="/">GAP2IT</a>
+    <button class="navbar-toggler border-0 ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#spNav"
+            aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="spNav">
+      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
+        <li class="nav-item"><a class="nav-link px-2" href="index.html">Overview</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link px-2 dropdown-toggle fw-bold" href="#" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Role Basics</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="ba-basics.html">Business Analyst</a></li>
+            <li><a class="dropdown-item" href="qa-basics.html" aria-current="page">Systems Tester (QA)</a></li>
+            <li><a class="dropdown-item" href="db-basics.html">Database Administrator</a></li>
+            <li><a class="dropdown-item" href="web-admin-basics.html">Web Administrator</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-2" href="micro-labs.html">Micro-Labs</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="../next-steps.html">Next Steps</a></li>
+        <li class="nav-item ms-2"><a class="btn-brand" href="../apply.html">Apply</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="sp-wrap">
+
+    <!-- ── Breadcrumb ── -->
+    <nav aria-label="Breadcrumb" class="breadcrumb-soft pt-4">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <a href="index.html">Starter Pack</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="current">QA Basics</span>
+    </nav>
+
+    <!-- ── Progress strip ── -->
+    <div class="progress-strip" role="navigation" aria-label="Your progress">
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Overview
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step active" aria-current="step">
+        <span class="ps-dot"></span> Role Basics
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Micro-Labs
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Next Steps
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Apply
+      </div>
+    </div>
+
+    <!-- ── Page header ── -->
+    <div class="sp-page-header">
+      <div class="eyebrow-pill mb-3">
+        <span class="dot" aria-hidden="true"></span>
+        Systems Testing · 15 minute read
+      </div>
+      <h1>What Systems Testers actually do.</h1>
+      <p class="sp-lead">
+        Plain English. Real examples. QA stands for Quality Assurance —
+        we'll use both terms, just like the industry does.
+      </p>
+    </div>
+
+    <!-- ── One sentence ── -->
+    <section aria-labelledby="oneliner-qa" class="mb-5">
+      <h2 id="oneliner-qa">The one-sentence version</h2>
+      <div class="card-surface p-4"
+           style="border-left: 4px solid var(--brand); border-radius: 0 var(--radius) var(--radius) 0;">
+        <p style="font-size:1.1rem; font-weight:600; color:var(--text); margin:0; line-height:1.6;">
+          A Systems Tester checks that software does exactly what it's
+          supposed to do — and finds what's broken before real users do.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── What QAs produce ── -->
+    <section aria-labelledby="produce-qa" class="mb-5">
+      <h2 id="produce-qa">What Systems Testers actually produce at work</h2>
+      <p class="sp-lead">
+        Testing is not clicking around hoping something breaks.
+        It's a disciplined process with specific, repeatable outputs.
+      </p>
+
+      <div class="grid mb-4">
+
+        <!-- Test cases -->
+        <div class="card-surface p-4">
+          <h3>Test Cases</h3>
+          <p class="sp-hint mb-3">
+            A test case describes one specific thing to check — what you
+            do, what you expect to happen, and whether it passed or failed.
+          </p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:var(--brand-100); padding:8px 12px;
+                        font-weight:700; color:var(--brand);">
+              TC-001: Save delivery address
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Steps:</span>
+              <span>Log in → Go to account → Add new address → Save</span>
+              <span style="font-weight:600; color:var(--text);">Expected:</span>
+              <span>Address appears in saved addresses list</span>
+              <span style="font-weight:600; color:var(--text);">Actual:</span>
+              <span>Address appears in saved addresses list</span>
+              <span style="font-weight:600; color:var(--text);">Result:</span>
+              <span style="color:var(--ok); font-weight:700;">PASS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Defect reports -->
+        <div class="card-surface p-4">
+          <h3>Defect Reports</h3>
+          <p class="sp-hint mb-3">
+            When something doesn't work, a tester writes a defect report —
+            clear enough that a developer can reproduce and fix it without
+            asking follow-up questions.
+          </p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:#FEE2E2; padding:8px 12px;
+                        font-weight:700; color:var(--danger);">
+              BUG-042: Save button unresponsive on mobile
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Steps:</span>
+              <span>Open on iPhone 14 Safari → Add address → Tap Save</span>
+              <span style="font-weight:600; color:var(--text);">Expected:</span>
+              <span>Address is saved and confirmation shown</span>
+              <span style="font-weight:600; color:var(--text);">Actual:</span>
+              <span>Nothing happens. No error shown.</span>
+              <span style="font-weight:600; color:var(--text);">Severity:</span>
+              <span style="color:var(--danger); font-weight:700;">High</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Test plan -->
+        <div class="card-surface p-4">
+          <h3>Test Plan</h3>
+          <p class="sp-hint mb-3">
+            Before testing begins, a QA writes a test plan — what will be
+            tested, what won't be tested, how long it will take, and what
+            "done" looks like. It sets expectations with the team.
+          </p>
+          <ul class="check-list">
+            <li>Scope: what's included and what's not</li>
+            <li>Approach: functional, regression, accessibility, performance</li>
+            <li>Entry criteria: when testing can start</li>
+            <li>Exit criteria: when testing is complete</li>
+            <li>Risks: what could prevent testing from happening</li>
+          </ul>
+        </div>
+
+        <!-- Test evidence -->
+        <div class="card-surface p-4">
+          <h3>Test Evidence</h3>
+          <p class="sp-hint mb-3">
+            Screenshots, screen recordings, and logs that prove testing
+            happened and show exactly what was found. Evidence protects
+            the tester and the team — if something goes wrong in production,
+            the test evidence shows what was checked.
+          </p>
+          <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                      border-radius:var(--radius-sm); padding:12px 14px;
+                      font-size:.85rem; color:var(--text); font-style:italic;">
+            "If it's not documented, it didn't happen."
+          </div>
+          <p class="sp-hint mt-3 mb-0">
+            This is one of the first professional habits new testers build.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Types of testing ── -->
+    <section aria-labelledby="types-heading" class="mb-5">
+      <h2 id="types-heading">Types of testing — good to know early</h2>
+      <p class="sp-hint mb-3">
+        You don't need to master all of these now. Just recognise the names.
+      </p>
+
+      <div class="row g-2">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Functional testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Does it do what it's supposed to do?
+              The most common type for new testers.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Regression testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Did this new change break something that was working before?
+              Run after every release.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Accessibility testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Can people with disabilities use this? Mandatory for
+              Australian government projects.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Exploratory testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              No script — just explore the system looking for
+              things that feel wrong. Requires judgment, not just process.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              UAT — User Acceptance Testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Real users test the system before it goes live.
+              BAs often coordinate this. QAs support it.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Automated testing
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Scripts that run tests automatically. Useful for repetitive
+              checks. Humans still decide what matters.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Common pitfalls ── -->
+    <section aria-labelledby="pitfalls-qa" class="mb-5">
+      <h2 id="pitfalls-qa">Common QA pitfalls — good to know early</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Vague defect reports
+            </div>
+            <p class="sp-hint mb-0">
+              "The login is broken" is not a defect report. A developer
+              can't fix what they can't reproduce. Steps, expected, actual,
+              environment — every time, without exception.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Only testing the happy path
+            </div>
+            <p class="sp-hint mb-0">
+              Testing what works when everything goes right is easy.
+              The real skill is testing what happens when things go wrong —
+              bad data, slow connections, unexpected user behaviour.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Marking a test as passed too quickly
+            </div>
+            <p class="sp-hint mb-0">
+              If it worked once on your machine, in Chrome, with perfect
+              data — that's not a passed test. That's one data point.
+              Good testers vary their conditions deliberately.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Adversarial relationship with developers
+            </div>
+            <p class="sp-hint mb-0">
+              QAs find bugs — but the goal isn't to catch developers out.
+              It's to ship quality software together. Good testers share
+              findings early, communicate clearly, and focus on the product.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── QA self-check ── -->
+    <section aria-labelledby="selfcheck-qa" class="mb-5">
+      <h2 id="selfcheck-qa">Quick self-check — does QA fit you?</h2>
+      <div class="card-surface p-4">
+        <p class="sp-hint mb-3">These aren't requirements — just signals worth noticing:</p>
+        <ul class="check-list">
+          <li>You notice when things don't work the way they should</li>
+          <li>You like being thorough and checking your own work</li>
+          <li>Writing clear, reproducible steps feels satisfying</li>
+          <li>You enjoy finding edge cases and asking "but what if...?"</li>
+          <li>You care about the user experience, not just whether it technically functions</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          You don't need all five. Two or three is enough to explore further.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Navigation ── -->
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-between
+                align-items-start mb-5 pt-3"
+         style="border-top: 1px solid var(--line);">
+      <a href="index.html" class="btn-ghost">← Back to Overview</a>
+      <div class="d-flex gap-2 flex-wrap">
+        <a href="ba-basics.html" class="btn-ghost">Read BA Basics</a>
+        <a href="db-basics.html" class="btn-ghost">DBA Basics</a>
+        <a href="web-admin-basics.html" class="btn-ghost">Web Admin Basics</a>
+        <a href="micro-labs.html" class="btn-brand">Next: Micro-Labs →</a>
+      </div>
+    </div>
+
+  </div><!-- /.sp-wrap -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="footer" role="contentinfo">
+  <div class="container-wide">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

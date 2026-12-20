@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sing Up</title> <!-- seeded typo -->
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Hands-on practice page for finding registration form bugs. Designed for beginners learning QA and bug reporting.">
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;margin:0;background:#fff}
+  header{background:#efefef;padding:10px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 16px}
+  .panel{border:1px solid #ddd;border-radius:8px;margin:24px 0;padding:16px;background:#fff}
+  .row{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+  @media (max-width:750px){.row{grid-template-columns:1fr}}
+  label{display:block;font-weight:600;margin:10px 0 6px}
+  input[type=text], input[type=password], input[type=email]{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px}
+  .btn{background:#ddd;color:#555;border:0;padding:10px 14px;border-radius:8px;cursor:pointer}
+  .muted{color:#777}
+  a{color:#777} /* low contrast + legacy bad links below */
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <strong>GAP2IT — Get a Job or Die Trying :)</strong> <!-- legacy branding preserved as defect -->
+    <nav>
+      <!-- Legacy contact & actions point to badurl.com intentionally -->
+      <a href="http://badurl.com/">Sign Up</a> • <a href="http://badurl.com/Login">Log on</a> • <a href="http://badurl.com/Contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Sing Up</h1>
+  <div class="panel">
+    <form id="register">
+      <div class="row">
+        <div>
+          <!-- Label says Name but id mismatches; accessibility/name mismatch -->
+          <label for="fullname">Name *</label>
+          <input id="fullnme" name="name" type="text" placeholder="e.g., Alex"> <!-- id typo -->
+        </div>
+        <div>
+          <!-- Using type="text" instead of email; missing required -->
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="text" placeholder="you@example.com">
+        </div>
+        <div>
+          <!-- Password fields mismatched; confirmation not compared -->
+          <label for="password">Password *</label>
+          <input id="password" name="password" type="password" value="password"> <!-- prefilled value -->
+        </div>
+        <div>
+          <label for="confirm">Confirm Password *</label>
+          <input id="confirm" name="confirm" type="password">
+        </div>
+      </div>
+
+      <!-- Terms links broken (legacy pattern) -->
+      <p class="muted">I agree to <a href="http://badurl.com/terms">Terms</a> and <a href="http://badurl.com/conditions">Conditions</a></p>
+
+      <!-- Button label typo + broken behavior -->
+      <button class="btn" id="signup">Sing Up</button>
+    </form>
+  </div>
+
+  <!-- Non-robust address block (legacy carry-over) -->
+  <p class="muted">3 EXAMPLE STREET, FRANKLIN, 2913 • <a href="http://badurl.com/enquiries@max-data.com">email</a></p>
+  <p class="muted">© 2018. All Rights Reserved</p>
+</main>
+
+<script>
+  // Intentional bugs:
+  // 1) No required checks; 2) No email validation; 3) Conf password ignored;
+  // 4) Submits to nowhere; 5) Focus not set on errors; 6) Alerts with generic message.
+  document.getElementById('signup').addEventListener('click', function(e){
+    e.preventDefault();
+    const name = document.getElementById('fullnme').value.trim();  // id mismatch makes this fragile
+    const email = document.getElementById('email').value.trim();
+    const pwd = document.getElementById('password').value;
+    const conf = document.getElementById('confirm').value;
+
+    // "Happy path" even when invalid
+    if (!name || !email || !pwd || !conf) {
+      alert('Something went wrong. Try again.'); // unhelpful
+      return; // no field focus
+    }
+    // Deliberately ignore password mismatch:
+    // if (pwd !== conf) { /* not checked */ }
+
+    // Fake success route to a non-existent page
+    window.location.href = '/welcome-new'; // 404 by design
+  });
+</script>
+
+<!--
+===========================
+SEED LIST (Register page)
+===========================
+• Legacy brand/strapline kept; low-contrast links (AA fail)
+• "Sign Up" header vs "Sing Up" button (typo)
+• Label/field mismatch: for="fullname" vs id="fullnme"
+• Email input uses type="text" (no validation)
+• Password preset value="password"
+• Confirmation mismatch ignored
+• Terms/Contact links point to badurl.com (broken)
+• Non-semantic error handling (generic alert, no aria-live)
+• No required attributes; no validation; no focus management
+• Stale © 2018 footer date
+
+Legacy inspirations for broken terms/contact and address/email patterns are drawn from my older “Sign Up” page content. 
+-->
+</body>
+</html>

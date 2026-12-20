@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Automated test output
+test-results/
+playwright-report/
+cypress/screenshots/
+cypress/videos/

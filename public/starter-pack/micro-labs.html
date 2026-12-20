@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Short, hands‑on BA and QA activities from the GAP2IT Starter Pack. Write real acceptance criteria and log real defects — no setup, no pressure.">
+ <title>Micro‑Labs — Try Real BA & QA Tasks | GAP2IT Starter Pack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Nav ── -->
+<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Starter Pack navigation">
+  <div class="container-wide d-flex align-items-center justify-content-between w-100">
+    <a class="navbar-brand me-4" href="/">GAP2IT</a>
+    <button class="navbar-toggler border-0 ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#spNav"
+            aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="spNav">
+      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
+        <li class="nav-item"><a class="nav-link px-2" href="index.html">Overview</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link px-2 dropdown-toggle" href="#" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Role Basics</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="ba-basics.html">Business Analyst</a></li>
+            <li><a class="dropdown-item" href="qa-basics.html">Systems Tester (QA)</a></li>
+            <li><a class="dropdown-item" href="db-basics.html">Database Administrator</a></li>
+            <li><a class="dropdown-item" href="web-admin-basics.html">Web Administrator</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-2 fw-bold" href="micro-labs.html"
+            aria-current="page">Micro-Labs</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="../next-steps.html">Next Steps</a></li>
+        <li class="nav-item ms-2"><a class="btn-brand" href="../apply.html">Apply</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="sp-wrap">
+
+    <!-- ── Breadcrumb ── -->
+    <nav aria-label="Breadcrumb" class="breadcrumb-soft pt-4">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <a href="index.html">Starter Pack</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="current">Micro-Labs</span>
+    </nav>
+
+    <!-- ── Progress strip ── -->
+    <div class="progress-strip" role="navigation" aria-label="Your progress">
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Overview
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Role Basics
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step active" aria-current="step">
+        <span class="ps-dot"></span> Micro-Labs
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Next Steps
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Apply
+      </div>
+    </div>
+
+    <!-- ── Page header ── -->
+    <div class="sp-page-header">
+      <div class="eyebrow-pill mb-3">
+        <span class="dot" aria-hidden="true"></span>
+        Hands-on · 10–15 minutes each
+      </div>
+      <h1>Time to do, not just read.</h1>
+      <p class="sp-lead">
+        Four short activities — one for each role. You don't need any
+        tools installed. Just a notepad or a blank document to write in.
+        These are the same types of tasks you'd do on a real project.
+      </p>
+      <div class="d-flex flex-wrap gap-2 mt-3" role="navigation" aria-label="Jump to a lab">
+        <a href="#lab-ba" class="btn-ghost">Lab 1 · BA</a>
+        <a href="#lab-qa" class="btn-ghost">Lab 2 · QA</a>
+        <a href="#lab-dba" class="btn-ghost">Lab 3 · Database</a>
+        <a href="#lab-web" class="btn-ghost">Lab 4 · Web Admin</a>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════
+         LAB 1: BA — Write Acceptance Criteria
+         ════════════════════════════════════════════════ -->
+    <section aria-labelledby="lab1-heading" class="mb-5" id="lab-ba">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+        <div style="background:var(--brand); color:white; font-size:.75rem; font-weight:700;
+                    letter-spacing:.05em; text-transform:uppercase; padding:5px 12px;
+                    border-radius:999px; white-space:nowrap;">
+          Lab 1 — BA
+        </div>
+        <h2 id="lab1-heading" style="margin:0; font-size:1.2rem;">
+          Write acceptance criteria for a real user story
+        </h2>
+      </div>
+
+      <!-- Brief -->
+      <div class="card-surface p-4 mb-4">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:12px;">
+          Your brief
+        </div>
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:16px;">
+          A client is building a self-service booking system for a physiotherapy
+          clinic. The product owner has given you the following user story.
+          Your job is to write the acceptance criteria.
+        </p>
+
+        <!-- User story card -->
+        <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                    border-radius:var(--radius-sm); padding:16px 20px; margin-bottom:16px;">
+          <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                      text-transform:uppercase; color:var(--brand); margin-bottom:10px;">
+            User Story
+          </div>
+          <p style="font-size:.95rem; color:var(--text); margin:0; line-height:1.7;">
+            As a <strong>patient</strong>,<br>
+            I want to <strong>book an appointment online</strong>,<br>
+            so that <strong>I don't have to call the clinic during business hours</strong>.
+          </p>
+        </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:0;">
+          Write at least <strong>4 acceptance criteria</strong> for this story.
+          Each one should be specific, testable, and unambiguous —
+          a tester should be able to read it and know exactly what to check.
+        </p>
+      </div>
+
+      <!-- Hints -->
+      <details class="mb-3">
+        <summary>Need a hint?</summary>
+        <p>
+          Think about these angles: What time slots should be available?
+          What happens if a slot is already taken? What confirmation does
+          the patient receive? Can they cancel or reschedule? What happens
+          if they enter invalid details?
+        </p>
+      </details>
+
+      <!-- Sample answer -->
+      <details class="mb-4">
+        <summary>See a sample answer</summary>
+        <p style="margin-bottom:12px;">
+          Here's one possible set of acceptance criteria. Yours don't need
+          to match exactly — good BA work often looks different from
+          different angles. What matters is specificity and testability.
+        </p>
+        <ul class="check-list">
+          <li>
+            The patient can select an available appointment slot from a
+            calendar showing the next 14 days
+          </li>
+          <li>
+            Slots already booked by other patients are displayed as
+            unavailable and cannot be selected
+          </li>
+          <li>
+            After booking, the patient receives a confirmation email
+            within 2 minutes containing the date, time, and practitioner name
+          </li>
+          <li>
+            The patient can cancel an appointment up to 24 hours before
+            the scheduled time via a link in the confirmation email
+          </li>
+          <li>
+            If the patient enters an invalid email address, an inline
+            error message appears before the form is submitted
+          </li>
+          <li>
+            The booking form is accessible on mobile devices with screen
+            widths from 320px and above
+          </li>
+        </ul>
+        <p style="color:var(--muted); font-size:.88rem; font-style:italic; margin-top:12px;">
+          Notice: each criterion is specific, testable, and has a clear
+          pass/fail state. "The system should be easy to use" would not
+          make this list.
+        </p>
+      </details>
+
+      <!-- Accessibility bonus -->
+      <div style="background:var(--surface-2); border:1px solid var(--line);
+                  border-radius:var(--radius-sm); padding:16px 20px;">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                    text-transform:uppercase; color:var(--ok); margin-bottom:8px;">
+          Bonus — Accessibility AC
+        </div>
+        <p style="color:var(--muted); font-size:.88rem; line-height:1.6; margin-bottom:8px;">
+          Australian government projects must meet WCAG 2.1 AA accessibility
+          standards. Try writing one acceptance criterion that addresses
+          accessibility for this booking form.
+        </p>
+        <details>
+          <summary style="font-size:.88rem;">See an example accessibility AC</summary>
+          <p style="font-size:.88rem;">
+            All form fields have a visible, descriptive label that is
+            programmatically associated with the input — not just placeholder
+            text — so that screen reader users can identify each field correctly.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════════════
+         LAB 2: QA — Defect the buggy pages
+         ════════════════════════════════════════════════ -->
+    <section aria-labelledby="lab2-heading" class="mb-5" id="lab-qa">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+        <div style="background:var(--danger); color:white; font-size:.75rem; font-weight:700;
+                    letter-spacing:.05em; text-transform:uppercase; padding:5px 12px;
+                    border-radius:999px; white-space:nowrap;">
+          Lab 2 — QA
+        </div>
+        <h2 id="lab2-heading" style="margin:0; font-size:1.2rem;">
+          Find and log defects on a real (broken) page
+        </h2>
+      </div>
+
+      <!-- Brief -->
+      <div class="card-surface p-4 mb-4">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:12px;">
+          Your brief
+        </div>
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:12px;">
+          A client has sent you two pages from their registration system for
+          review before launch. Your job is to test them and document what
+          you find — exactly as you would on a real project.
+        </p>
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:16px;">
+          For each defect you find, write it up using this format:
+        </p>
+
+        <!-- Defect template -->
+        <div style="background:var(--surface-2); border:1px solid var(--line);
+                    border-radius:var(--radius-sm); padding:14px 16px; margin-bottom:16px;
+                    font-size:.85rem;">
+          <div style="display:grid; grid-template-columns:auto 1fr;
+                      gap:4px 16px; color:var(--muted);">
+            <span style="font-weight:700; color:var(--text);">Title:</span>
+            <span>Short description of the defect</span>
+            <span style="font-weight:700; color:var(--text);">Steps to reproduce:</span>
+            <span>Numbered steps to make it happen</span>
+            <span style="font-weight:700; color:var(--text);">Expected:</span>
+            <span>What should happen</span>
+            <span style="font-weight:700; color:var(--text);">Actual:</span>
+            <span>What actually happens</span>
+            <span style="font-weight:700; color:var(--text);">Severity:</span>
+            <span>Critical / High / Medium / Low</span>
+          </div>
+        </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:16px;">
+          Open both pages below. Take your time. Write down everything
+          you notice — big or small. A real QA doesn't ignore the small stuff.
+        </p>
+
+        <!-- Page links -->
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <a href="login-buggy.html" target="_blank" rel="noopener"
+               class="card-surface p-3 d-flex gap-3 align-items-center text-decoration-none"
+               style="border-color:var(--danger); transition: box-shadow .15s;">
+              <div style="width:36px; height:36px; background:#FEE2E2; border-radius:var(--radius-xs);
+                          display:flex; align-items:center; justify-content:center;
+                          font-size:.8rem; font-weight:700; color:var(--danger); flex-shrink:0;">
+                QA
+              </div>
+              <div>
+                <div style="font-size:.9rem; font-weight:700; color:var(--text);">
+                  Login page
+                </div>
+                <div class="sp-hint">Opens in a new tab</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-sm-6">
+            <a href="register-buggy.html" target="_blank" rel="noopener"
+               class="card-surface p-3 d-flex gap-3 align-items-center text-decoration-none"
+               style="border-color:var(--danger); transition: box-shadow .15s;">
+              <div style="width:36px; height:36px; background:#FEE2E2; border-radius:var(--radius-xs);
+                          display:flex; align-items:center; justify-content:center;
+                          font-size:.8rem; font-weight:700; color:var(--danger); flex-shrink:0;">
+                QA
+              </div>
+              <div>
+                <div style="font-size:.9rem; font-weight:700; color:var(--text);">
+                  Registration page
+                </div>
+                <div class="sp-hint">Opens in a new tab</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hint -->
+      <details class="mb-4">
+        <summary>Need a hint? (read only after you've tried)</summary>
+        <p>Look at these areas: page titles and headings, form labels,
+          navigation links, button behaviour, input types, validation,
+          contrast and readability, error messages, and anything that
+          feels legally or professionally inappropriate.</p>
+      </details>
+
+      <!-- ── REVEAL ── -->
+      <details id="defect-reveal" class="mb-4">
+        <summary style="font-weight:700; color:var(--brand);">
+          See the full defect list — how many did you find?
+        </summary>
+
+        <p style="margin-top:16px; color:var(--muted); font-size:.9rem; margin-bottom:16px;">
+          These are the defects we planted. This is also an example of
+          what a proper defect log looks like — notice the format,
+          the severity ratings, and the level of specificity.
+        </p>
+
+        <!-- Login page defects -->
+        <div style="font-size:.8rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:10px;">
+          Login page defects
+        </div>
+
+        <div class="row g-2 mb-4">
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--danger);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-001 · Typo in page title and heading: "Logon hear"
+                </div>
+                <span style="background:#FEE2E2; color:var(--danger); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Medium
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>"Log in" or "Login" — correct spelling</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>"Logon hear" — misspelled in page title, h1, and tab title</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--danger);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-002 · Password field not masked
+                </div>
+                <span style="background:#FEE2E2; color:var(--danger); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Critical
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>Password input uses type="password" — characters hidden</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>Password input uses type="text" — password visible on screen</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--warn);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-003 · Missing form labels — accessibility failure
+                </div>
+                <span style="background:#FEF3C7; color:var(--warn); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  High
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>Each input has a programmatic label associated via for/id</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>Placeholders used as labels — disappear on input, fail WCAG 1.3.1</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--warn);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-004 · Form submit prevented with no user feedback
+                </div>
+                <span style="background:#FEF3C7; color:var(--warn); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  High
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>Submitting the form navigates the user or shows a clear result</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>Nothing happens. No error, no navigation, no feedback whatsoever</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card-surface p-3 h-100"
+                 style="border-left:3px solid var(--muted);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-005 · Broken navigation links
+                </div>
+                <span style="background:var(--surface-2); color:var(--muted); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Medium
+                </span>
+              </div>
+              <div style="margin-top:8px; font-size:.82rem; color:var(--muted);">
+                Home link points to # — goes nowhere. Register link routes
+                to /account/Registar — broken path with typo baked in.
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card-surface p-3 h-100"
+                 style="border-left:3px solid var(--muted);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-006 · Stale copyright date
+                </div>
+                <span style="background:var(--surface-2); color:var(--muted); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Low
+                </span>
+              </div>
+              <div style="margin-top:8px; font-size:.82rem; color:var(--muted);">
+                Footer shows © 2018. Damages credibility and may have
+                legal implications depending on jurisdiction.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Registration page defects -->
+        <div style="font-size:.8rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:10px;">
+          Registration page defects
+        </div>
+
+        <div class="row g-2 mb-4">
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--danger);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-007 · Typo in page title and heading: "Sing Up"
+                </div>
+                <span style="background:#FEE2E2; color:var(--danger); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Medium
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>"Sign Up" — correct spelling</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>"Sing Up" — appears in page title, h1, and submit button (three occurrences)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card-surface p-3"
+                 style="border-left:3px solid var(--danger);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-008 · All navigation links broken (badurl.com)
+                </div>
+                <span style="background:#FEE2E2; color:var(--danger); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  Critical
+                </span>
+              </div>
+              <div style="display:grid; grid-template-columns:80px 1fr;
+                          gap:2px 12px; margin-top:8px; font-size:.82rem; color:var(--muted);">
+                <span style="font-weight:600; color:var(--text);">Expected:</span>
+                <span>Nav links route to correct internal pages</span>
+                <span style="font-weight:600; color:var(--text);">Actual:</span>
+                <span>All links including Sign Up, Log on, Contact, Terms, and Conditions
+                      point to http://badurl.com — completely broken</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card-surface p-3 h-100"
+                 style="border-left:3px solid var(--warn);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-009 · No client-side validation
+                </div>
+                <span style="background:#FEF3C7; color:var(--warn); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  High
+                </span>
+              </div>
+              <div style="margin-top:8px; font-size:.82rem; color:var(--muted);">
+                No required attributes on any fields. Form can be submitted
+                completely empty with no error shown to the user.
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card-surface p-3 h-100"
+                 style="border-left:3px solid var(--warn);">
+              <div style="display:flex; justify-content:space-between;
+                          align-items:flex-start; gap:8px; flex-wrap:wrap;">
+                <div style="font-weight:700; font-size:.88rem; color:var(--text);">
+                  DEF-010 · Inappropriate brand tagline
+                </div>
+                <span style="background:#FEF3C7; color:var(--warn); font-size:.72rem;
+                             font-weight:700; padding:2px 8px; border-radius:999px;
+                             white-space:nowrap;">
+                  High
+                </span>
+              </div>
+              <div style="margin-top:8px; font-size:.82rem; color:var(--muted);">
+                Site header reads "GAP2IT — Get a Job or Die Trying".
+                Unprofessional and potentially distressing. Not suitable
+                for a client-facing registration page.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Reflection -->
+        <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                    border-radius:var(--radius-sm); padding:16px 20px;">
+          <div style="font-size:.8rem; font-weight:700; letter-spacing:.05em;
+                      text-transform:uppercase; color:var(--brand); margin-bottom:8px;">
+            Reflection
+          </div>
+          <p style="color:var(--muted); font-size:.88rem; line-height:1.65; margin-bottom:8px;">
+            How many did you find? Most people catch 5–7 on their first
+            attempt without any training. With a structured approach —
+            working through each area methodically — experienced testers
+            find all 10 and often spot issues beyond the planted ones.
+          </p>
+          <p style="color:var(--muted); font-size:.88rem; line-height:1.65; margin:0;">
+            Notice the difference between Critical (password visible to
+            shoulder-surfers, all navigation broken) and Low (stale date).
+            Severity matters — it tells the development team what to fix
+            first. That judgment is a skill, and you're already building it.
+          </p>
+        </div>
+
+      </details>
+    </section>
+
+
+    <!-- ════════════════════════════════════════════════
+         LAB 3: DBA — Database register
+         ════════════════════════════════════════════════ -->
+    <section aria-labelledby="lab3-heading" class="mb-5" id="lab-dba">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px; flex-wrap:wrap;">
+        <div style="background:var(--ok); color:white; font-size:.75rem; font-weight:700;
+                    letter-spacing:.05em; text-transform:uppercase; padding:5px 12px;
+                    border-radius:999px; white-space:nowrap;">
+          Lab 3 — Database
+        </div>
+        <h2 id="lab3-heading" style="margin:0; font-size:1.2rem;">
+          Work out what each database is — and what could go wrong
+        </h2>
+      </div>
+
+      <div class="card-surface p-4 mb-4">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:12px;">
+          Your brief
+        </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:12px;">
+          A small business has inherited eight databases on shared hosting.
+          The hosting control panel shows names and sizes — nothing else.
+          Nobody remembers which database belongs to which website, and
+          someone has asked: <em>&ldquo;Which of these can we safely delete,
+          and do we actually have backups?&rdquo;</em>
+        </p>
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:16px;">
+          All you know about backups: someone thinks the host &ldquo;backs everything
+          up every night&rdquo;. Nobody has checked. Nobody has ever tried a restore.
+        </p>
+
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Name</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Size</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Last changed</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">What you found</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">db_4812_a</td><td style="padding:8px 10px; vertical-align:top; ">340 MB</td><td style="padding:8px 10px; vertical-align:top; ">2 days ago</td><td style="padding:8px 10px; vertical-align:top; ">A connection setting in the online shop&rsquo;s configuration points to it</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">shop_old</td><td style="padding:8px 10px; vertical-align:top; ">210 MB</td><td style="padding:8px 10px; vertical-align:top; ">14 months ago</td><td style="padding:8px 10px; vertical-align:top; ">Tables: Orders, Customers, Products</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">wp_main</td><td style="padding:8px 10px; vertical-align:top; ">85 MB</td><td style="padding:8px 10px; vertical-align:top; ">Yesterday</td><td style="padding:8px 10px; vertical-align:top; ">Every table name starts with <code>wp_</code> (posts, users, options)</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">test2</td><td style="padding:8px 10px; vertical-align:top; ">2 MB</td><td style="padding:8px 10px; vertical-align:top; ">3 years ago</td><td style="padding:8px 10px; vertical-align:top; ">Tables: Table1, Table2</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">crm_bkp</td><td style="padding:8px 10px; vertical-align:top; ">190 MB</td><td style="padding:8px 10px; vertical-align:top; ">9 months ago</td><td style="padding:8px 10px; vertical-align:top; ">Name suggests a backup of a CRM. Nothing connects to it</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">newsletter</td><td style="padding:8px 10px; vertical-align:top; ">12 MB</td><td style="padding:8px 10px; vertical-align:top; ">5 days ago</td><td style="padding:8px 10px; vertical-align:top; ">Tables: Subscribers, Campaigns</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">db_7733</td><td style="padding:8px 10px; vertical-align:top; ">40 MB</td><td style="padding:8px 10px; vertical-align:top; ">6 months ago</td><td style="padding:8px 10px; vertical-align:top; ">No clue. Tables mean nothing, no connection found</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">members</td><td style="padding:8px 10px; vertical-align:top; ">55 MB</td><td style="padding:8px 10px; vertical-align:top; ">3 weeks ago</td><td style="padding:8px 10px; vertical-align:top; ">Tables: Members, Payments. The Password column holds readable text</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin:16px 0 12px;">
+          <strong style="color:var(--text);">Your job — three parts:</strong>
+        </p>
+        <ol style="color:var(--muted); line-height:1.8; margin-bottom:16px; padding-left:20px;">
+          <li>Build a <strong>database register</strong> — one row per database, using the columns below.</li>
+          <li>Answer the question: <strong>which can be deleted today?</strong></li>
+          <li>Name the <strong>top 3 risks</strong>, most urgent first.</li>
+        </ol>
+
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Database</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Probably belongs to</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Live / Test / Unknown</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Backup evidence?</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Risk</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Next action</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">&nbsp;</td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+      </div>
+
+      <details class="mb-3">
+        <summary>Need a hint?</summary>
+        <p>
+          Table names tell you what a database is for — Orders and Customers
+          point to a shop, <code>wp_</code> means WordPress. A recent
+          &ldquo;last changed&rdquo; date means it&rsquo;s probably in daily use.
+          And ask yourself: is &ldquo;nothing connects to it&rdquo; the same as
+          &ldquo;nobody needs it&rdquo;? A monthly report or a different server
+          might still be using it.
+        </p>
+      </details>
+
+      <details class="mb-4">
+        <summary>See a sample answer</summary>
+        <p style="margin-bottom:12px;">
+          Yours doesn&rsquo;t need to match exactly. What matters is that every row
+          says <em>how sure you are</em> — and why.
+        </p>
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Database</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Probably belongs to</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Status</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Backup evidence?</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Next action</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">db_4812_a</td><td style="padding:8px 10px; vertical-align:top; ">Online shop (confirmed by the configuration setting)</td><td style="padding:8px 10px; vertical-align:top; ">Live</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Confirm backup exists, then test a restore</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">shop_old</td><td style="padding:8px 10px; vertical-align:top; ">Previous version of the shop (high confidence)</td><td style="padding:8px 10px; vertical-align:top; ">Unknown</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Back up, then ask who needs the old orders</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">wp_main</td><td style="padding:8px 10px; vertical-align:top; ">A WordPress website</td><td style="padding:8px 10px; vertical-align:top; ">Live</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Confirm backup, find which site</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">test2</td><td style="padding:8px 10px; vertical-align:top; ">Someone&rsquo;s experiment</td><td style="padding:8px 10px; vertical-align:top; ">Test (probably)</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Low risk. Back up once, then retire</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">crm_bkp</td><td style="padding:8px 10px; vertical-align:top; ">A copy of a CRM system</td><td style="padding:8px 10px; vertical-align:top; ">Unknown</td><td style="padding:8px 10px; vertical-align:top; ">Possibly a copy of a CRM database. Its purpose and recoverability are unverified.</td><td style="padding:8px 10px; vertical-align:top; ">Find the original CRM. Don&rsquo;t delete yet</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">newsletter</td><td style="padding:8px 10px; vertical-align:top; ">Email list and campaigns</td><td style="padding:8px 10px; vertical-align:top; ">Live</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Confirm backup. Contains personal details</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">db_7733</td><td style="padding:8px 10px; vertical-align:top; ">No idea</td><td style="padding:8px 10px; vertical-align:top; ">Unknown</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Rule out every other database first, then investigate</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">members</td><td style="padding:8px 10px; vertical-align:top; ">Membership and payments site</td><td style="padding:8px 10px; vertical-align:top; ">Live</td><td style="padding:8px 10px; vertical-align:top; ">None seen</td><td style="padding:8px 10px; vertical-align:top; ">Fix the password storage urgently</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        <p style="margin:16px 0 8px;"><strong style="color:var(--text);">Which can be deleted today?</strong></p>
+        <p style="color:var(--muted); font-size:.9rem;">
+          <strong>None.</strong> &ldquo;Unknown&rdquo; is not the same as &ldquo;unused&rdquo;.
+          None. Before deleting a database, confirm ownership, application dependencies, retention requirements and recovery arrangements. Review connection configurations, logs and usage evidence, then obtain approval for a documented decommissioning plan with verified backups and a rollback procedure.
+        </p>
+        <p style="margin:16px 0 8px;"><strong style="color:var(--text);">Top 3 risks</strong></p>
+        <ul class="check-list">
+          <li>
+            <strong>Nobody has ever tested a restore.</strong> Backups that have
+            never been restored are an assumption. The live databases are the ones
+            that matter most.
+          </li>
+          <li>
+            <strong>The members database stores passwords as readable text.</strong>
+            If it&rsquo;s ever exposed, every member&rsquo;s password is exposed. This is a
+            security problem as well as a data problem.
+          </li>
+          <li>
+            <strong>Three databases have no known owner</strong> (shop_old, crm_bkp,
+            db_7733). Without owners, nobody decides what happens to them — and
+            someone will eventually delete the wrong one.
+          </li>
+        </ul>
+        <p style="color:var(--muted); font-size:.88rem; font-style:italic; margin-top:12px;">
+          Notice what a DBA is really doing here: not clever technical work,
+          but turning &ldquo;I think so&rdquo; into &ldquo;I know, and here&rsquo;s the evidence&rdquo;.
+        </p>
+      </details>
+
+      <div style="background:var(--surface-2); border:1px solid var(--line);
+                  border-radius:var(--radius-sm); padding:16px 20px;">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                    text-transform:uppercase; color:var(--ok); margin-bottom:8px;">
+          Do it for real — your own databases
+        </div>
+        <p style="color:var(--muted); font-size:.88rem; line-height:1.6; margin-bottom:8px;">
+          If you have access to a database you own or are responsible for —
+          a hobby site, a small business, a training environment — build the
+          same register from the real thing. Your host&rsquo;s control panel
+          will list the database names. To peek inside one without changing
+          anything, this read-only query lists its tables:
+        </p>
+        <pre style="background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-xs); padding:10px 12px; font-size:.82rem; margin-bottom:8px; overflow-x:auto;"><code>SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES;</code></pre>
+        <p style="color:var(--muted); font-size:.82rem; line-height:1.6; margin-bottom:8px;">
+          It works on SQL Server, MySQL and PostgreSQL. On shared hosting your
+          permissions may limit what you can see. Only look at data you&rsquo;re
+          entitled to, and don&rsquo;t change anything.
+        </p>
+        <p style="color:var(--muted); font-size:.88rem; line-height:1.6; margin:0; font-style:italic;">
+          Why this lab exists: the person who wrote it looks after a good
+          number of SQL databases on shared hosting, and can&rsquo;t always say off the
+          top of their head which one belongs to which website. That&rsquo;s normal.
+          It&rsquo;s also exactly what the register is for.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ════════════════════════════════════════════════
+         LAB 4: WEB ADMIN — Site register
+         ════════════════════════════════════════════════ -->
+    <section aria-labelledby="lab4-heading" class="mb-5" id="lab-web">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px; flex-wrap:wrap;">
+        <div style="background:var(--warn); color:white; font-size:.75rem; font-weight:700;
+                    letter-spacing:.05em; text-transform:uppercase; padding:5px 12px;
+                    border-radius:999px; white-space:nowrap;">
+          Lab 4 — Web Admin
+        </div>
+        <h2 id="lab4-heading" style="margin:0; font-size:1.2rem;">
+          Take control of a pile of websites nobody has been tracking
+        </h2>
+      </div>
+
+      <div class="card-surface p-4 mb-4">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.06em;
+                    text-transform:uppercase; color:var(--muted); margin-bottom:12px;">
+          Your brief
+        </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:12px;">
+          A small business runs eight websites, set up by different people over
+          the years. Nobody has a complete list. <strong>Assume today is 1 March.</strong>
+          The owner asks: <em>&ldquo;Is anything about to break — and what do I need
+          to deal with this month?&rdquo;</em>
+        </p>
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:16px;">
+          &ldquo;Certificate expires&rdquo; is the date the site&rsquo;s security padlock stops working.
+          After that, browsers warn visitors the site isn&rsquo;t safe.
+        </p>
+
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Site</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Built with</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Certificate expires</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Last updated</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Notes</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">shop.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">WordPress</td><td style="padding:8px 10px; vertical-align:top; ">18 Mar</td><td style="padding:8px 10px; vertical-align:top; ">2 months ago</td><td style="padding:8px 10px; vertical-align:top; ">Takes card payments</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">www.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">Hand-built pages</td><td style="padding:8px 10px; vertical-align:top; ">22 Jun</td><td style="padding:8px 10px; vertical-align:top; ">3 years ago</td><td style="padding:8px 10px; vertical-align:top; ">Main brochure site</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">blog.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">WordPress</td><td style="padding:8px 10px; vertical-align:top; ">9 Mar</td><td style="padding:8px 10px; vertical-align:top; ">11 months ago</td><td style="padding:8px 10px; vertical-align:top; ">Admin screen says &ldquo;plugin updates available&rdquo;</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">portal.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">Custom application</td><td style="padding:8px 10px; vertical-align:top; ">Expired 2 days ago</td><td style="padding:8px 10px; vertical-align:top; ">4 months ago</td><td style="padding:8px 10px; vertical-align:top; ">Customers log in here</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">oldpromo.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">Hand-built pages</td><td style="padding:8px 10px; vertical-align:top; ">30 Apr</td><td style="padding:8px 10px; vertical-align:top; ">4 years ago</td><td style="padding:8px 10px; vertical-align:top; ">Campaign ended. Still online</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">staging.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">Custom application</td><td style="padding:8px 10px; vertical-align:top; ">5 Sep</td><td style="padding:8px 10px; vertical-align:top; ">Yesterday</td><td style="padding:8px 10px; vertical-align:top; ">Test copy of the portal. Anyone can open it, no password</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">members.example.org</td><td style="padding:8px 10px; vertical-align:top; ">Older CMS</td><td style="padding:8px 10px; vertical-align:top; ">12 Apr</td><td style="padding:8px 10px; vertical-align:top; ">2 years ago</td><td style="padding:8px 10px; vertical-align:top; ">One admin login, shared by four people</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; font-weight:700; color:var(--text);">events.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">WordPress</td><td style="padding:8px 10px; vertical-align:top; ">2 Jul</td><td style="padding:8px 10px; vertical-align:top; ">1 month ago</td><td style="padding:8px 10px; vertical-align:top; ">The person who ran it left. Nobody has a login</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        <p style="color:var(--muted); line-height:1.7; margin:16px 0 12px;">
+          <strong style="color:var(--text);">Your job — three parts:</strong>
+        </p>
+        <ol style="color:var(--muted); line-height:1.8; margin-bottom:16px; padding-left:20px;">
+          <li>Build a <strong>site register</strong> with a <em>days left</em> column, counted from 1 March.</li>
+          <li>Put the certificate problems in <strong>order of urgency</strong>.</li>
+          <li>Find <strong>at least three risks that have nothing to do with certificates</strong>.</li>
+        </ol>
+
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Site</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Expires</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Days left</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Owner</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Risk</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Action</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">&nbsp;</td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td><td style="padding:8px 10px; vertical-align:top; "></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+      </div>
+
+      <details class="mb-3">
+        <summary>Need a hint?</summary>
+        <p>
+          For the second part, urgency is not just &ldquo;soonest first&rdquo;. What happens
+          to the business if each site shows a warning — and which one is already showing it?
+          For the third part, read the Notes column again. Who can get in? Who can&rsquo;t?
+          What&rsquo;s sitting online that no longer needs to be?
+        </p>
+      </details>
+
+      <details class="mb-4">
+        <summary>See a sample answer</summary>
+        <p style="margin-bottom:12px;">Days left, counted from 1 March:</p>
+          <div class="table-responsive" style="border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--surface);">
+            <table class="table table-sm mb-0" style="font-size:.82rem; color:var(--muted);">
+              <thead><tr style="background:var(--surface-2);"><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Site</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Days left</th><th style="padding:8px 10px; font-weight:700; color:var(--text); white-space:nowrap;">Priority</th></tr></thead>
+              <tbody>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">portal.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">Already expired</td><td style="padding:8px 10px; vertical-align:top; ">1 — fix today. Customers are seeing warnings right now</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">blog.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">8</td><td style="padding:8px 10px; vertical-align:top; ">2 — renew this week</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">shop.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">17</td><td style="padding:8px 10px; vertical-align:top; ">3 — renew early. Payments make this the costliest to get wrong</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">members.example.org</td><td style="padding:8px 10px; vertical-align:top; ">42</td><td style="padding:8px 10px; vertical-align:top; ">4 — diarise a month ahead</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">oldpromo.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">60</td><td style="padding:8px 10px; vertical-align:top; ">5 — probably retire rather than renew (check first)</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">www.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">113</td><td style="padding:8px 10px; vertical-align:top; ">6 — calendar reminder</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">events.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">123</td><td style="padding:8px 10px; vertical-align:top; ">7 — can&rsquo;t renew without access. See below</td></tr>
+              <tr><td style="padding:8px 10px; vertical-align:top; ">staging.example.com.au</td><td style="padding:8px 10px; vertical-align:top; ">188</td><td style="padding:8px 10px; vertical-align:top; ">8 — calendar reminder</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        <p style="margin:16px 0 8px;"><strong style="color:var(--text);">Risks that aren&rsquo;t certificates</strong></p>
+        <ul class="check-list">
+          <li>
+            <strong>Staging site open to everyone.</strong> Test copies often hold
+            real data and unfinished code. Put a password on it or take it offline.
+          </li>
+          <li>
+            <strong>Shared admin login on members.example.org.</strong> If something
+            changes, nobody can tell who did it — and when someone leaves, the
+            password they know is still valid. Give each person their own account.
+          </li>
+          <li>
+            <strong>Nobody can log in to events.example.com.au.</strong> A site you
+            can&rsquo;t access is a site you can&rsquo;t update, renew or switch off.
+            Recover access through the hosting account or domain owner.
+          </li>
+          <li>
+            <strong>Blog with pending plugin updates for 11 months.</strong> Updates
+            often contain security fixes. Take a backup, update, check the site.
+          </li>
+          <li>
+            <strong>oldpromo is four years old and unused.</strong> Old sites nobody
+            watches are an easy way in. Check nothing links to it, then retire it.
+          </li>
+        </ul>
+        <p style="color:var(--muted); font-size:.88rem; font-style:italic; margin-top:12px;">
+          Notice that the most urgent item (the expired certificate) was the
+          easy one to spot. The quiet risks were hiding in the Notes column.
+        </p>
+      </details>
+
+      <div style="background:var(--surface-2); border:1px solid var(--line);
+                  border-radius:var(--radius-sm); padding:16px 20px;">
+        <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                    text-transform:uppercase; color:var(--ok); margin-bottom:8px;">
+          Do it for real — your own websites
+        </div>
+        <p style="color:var(--muted); font-size:.88rem; line-height:1.6; margin-bottom:8px;">
+          Pick any websites you own or look after and build the same register.
+          Click the padlock beside the address in your browser and look for
+          the certificate details — you&rsquo;ll find its expiry date (the exact
+          clicks differ by browser). Then add the things only you know:
+          where it&rsquo;s hosted, where the domain name is registered, who has a login.
+        </p>
+        <p style="color:var(--muted); font-size:.88rem; line-height:1.6; margin:0; font-style:italic;">
+          Most people find at least one surprise. Finding it on a quiet
+          afternoon is much better than finding it when a customer phones.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ── What to do with your work ── -->
+    <section aria-labelledby="save-heading" class="mb-5">
+      <h2 id="save-heading">What to do with what you've just made</h2>
+      <div class="card-surface p-4">
+        <p style="color:var(--muted); line-height:1.7; margin-bottom:12px;">
+          Whatever you made — acceptance criteria, a defect log, a database
+          register or a site register — is a real work output. It belongs in
+          your evidence folder — the same folder you'll build throughout the
+          full program.
+        </p>
+        <ul class="check-list">
+          <li>Save your AC in a document labelled with the story and date</li>
+          <li>Format your defects as a simple table: ID, title, steps, expected, actual, severity</li>
+          <li>Keep registers in a spreadsheet, with the date you built them — a register is only useful if it&rsquo;s kept up to date</li>
+          <li>Screenshot anything visual — a screenshot is evidence, a description is not</li>
+          <li>Keep everything. Even early rough work shows progress over time</li>
+        </ul>
+        <p style="color:var(--muted); font-size:.88rem; font-style:italic; margin-top:12px; margin-bottom:0;">
+          If it's not documented, it didn't happen. This is the first
+          professional habit worth building.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Navigation ── -->
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-between
+                align-items-start mb-5 pt-3"
+         style="border-top: 1px solid var(--line);">
+      <a href="index.html" class="btn-ghost">← Back to Overview</a>
+      <a href="../next-steps.html" class="btn-brand">Next: Next Steps →</a>
+    </div>
+
+  </div><!-- /.sp-wrap -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="footer" role="contentinfo">
+  <div class="container-wide">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

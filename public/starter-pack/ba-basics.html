@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="What Business Analysts actually do at work — explained in plain English with real examples. Part of the GAP2IT free Starter Pack.">
+ <title>BA Basics — What Business Analysts Actually Do | GAP2IT Starter Pack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Nav ── -->
+<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Starter Pack navigation">
+  <div class="container-wide d-flex align-items-center justify-content-between w-100">
+    <a class="navbar-brand me-4" href="/">GAP2IT</a>
+    <button class="navbar-toggler border-0 ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#spNav"
+            aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="spNav">
+      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
+        <li class="nav-item"><a class="nav-link px-2" href="index.html">Overview</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link px-2 dropdown-toggle fw-bold" href="#" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Role Basics</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="ba-basics.html" aria-current="page">Business Analyst</a></li>
+            <li><a class="dropdown-item" href="qa-basics.html">Systems Tester (QA)</a></li>
+            <li><a class="dropdown-item" href="db-basics.html">Database Administrator</a></li>
+            <li><a class="dropdown-item" href="web-admin-basics.html">Web Administrator</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-2" href="micro-labs.html">Micro-Labs</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="../next-steps.html">Next Steps</a></li>
+        <li class="nav-item ms-2"><a class="btn-brand" href="../apply.html">Apply</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="sp-wrap">
+
+    <!-- ── Breadcrumb ── -->
+    <nav aria-label="Breadcrumb" class="breadcrumb-soft pt-4">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <a href="index.html">Starter Pack</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="current">BA Basics</span>
+    </nav>
+
+    <!-- ── Progress strip ── -->
+    <div class="progress-strip" role="navigation" aria-label="Your progress">
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Overview
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step active" aria-current="step">
+        <span class="ps-dot"></span> Role Basics
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Micro-Labs
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Next Steps
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Apply
+      </div>
+    </div>
+
+    <!-- ── Page header ── -->
+    <div class="sp-page-header">
+      <div class="eyebrow-pill mb-3">
+        <span class="dot" aria-hidden="true"></span>
+        Business Analysis · 15 minute read
+      </div>
+      <h1>What Business Analysts actually do.</h1>
+      <p class="sp-lead">
+        Plain English. Real examples. No jargon until you need it —
+        and when we use a term, we explain it immediately.
+      </p>
+    </div>
+
+    <!-- ── The one-sentence version ── -->
+    <section aria-labelledby="oneliner-heading" class="mb-5">
+      <h2 id="oneliner-heading">The one-sentence version</h2>
+      <div class="card-surface p-4"
+           style="border-left: 4px solid var(--brand); border-radius: 0 var(--radius) var(--radius) 0;">
+        <p style="font-size:1.1rem; font-weight:600; color:var(--text); margin:0; line-height:1.6;">
+          A Business Analyst figures out what a business actually needs,
+          writes it down clearly, and makes sure the right thing gets built.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── What BAs produce ── -->
+    <section aria-labelledby="produce-heading" class="mb-5">
+      <h2 id="produce-heading">What BAs actually produce at work</h2>
+      <p class="sp-lead">
+        Not vague "strategy documents." Specific, practical outputs that
+        developers, testers, and stakeholders use every day.
+      </p>
+
+      <div class="grid mb-4">
+
+        <!-- User Stories -->
+        <div class="card-surface p-4">
+          <h3>User Stories</h3>
+          <p class="sp-hint mb-3">
+            A short description of a feature written from the user's point of view.
+            Always follows the same pattern:
+          </p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); padding:14px 16px; margin-bottom:12px;
+                      font-family:ui-monospace,monospace; font-size:.85rem; color:var(--text);">
+            As a <em style="color:var(--brand);">[type of user]</em>,<br>
+            I want to <em style="color:var(--brand);">[do something]</em>,<br>
+            so that <em style="color:var(--brand);">[I get this benefit]</em>.
+          </div>
+          <p class="sp-hint mb-2"><strong style="color:var(--text);">Real example:</strong></p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); padding:14px 16px;
+                      font-size:.88rem; color:var(--muted); line-height:1.6;">
+            As a <strong>returning customer</strong>,<br>
+            I want to <strong>save my delivery address</strong>,<br>
+            so that <strong>I don't have to re-enter it every time I order</strong>.
+          </div>
+        </div>
+
+        <!-- Acceptance Criteria -->
+        <div class="card-surface p-4">
+          <h3>Acceptance Criteria (AC)</h3>
+          <p class="sp-hint mb-3">
+            The conditions a feature must meet before it's considered done.
+            Written so a tester can verify them — yes or no, pass or fail.
+          </p>
+          <p class="sp-hint mb-2"><strong style="color:var(--text);">For the story above, the AC might be:</strong></p>
+          <ul class="check-list">
+            <li>The customer can save up to 3 delivery addresses</li>
+            <li>Saved addresses appear in a dropdown at checkout</li>
+            <li>The customer can delete a saved address at any time</li>
+            <li>If no address is saved, the standard entry form appears</li>
+          </ul>
+          <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+            Notice: each one is specific, testable, and unambiguous.
+            "It works properly" is not acceptance criteria.
+          </p>
+        </div>
+
+        <!-- Process flows -->
+        <div class="card-surface p-4">
+          <h3>Process Flows</h3>
+          <p class="sp-hint mb-3">
+            Simple diagrams showing how a process works — what happens first,
+            what decision is made, what happens next. You don't need expensive
+            software. A whiteboard sketch is a process flow.
+          </p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); padding:14px 16px; font-size:.85rem;">
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; color:var(--muted);">
+              <span style="background:var(--brand-100); color:var(--brand);
+                           padding:4px 10px; border-radius:999px; font-weight:600; font-size:.8rem;">
+                Customer places order
+              </span>
+              <span aria-hidden="true">→</span>
+              <span style="background:var(--surface); border:1px solid var(--line);
+                           padding:4px 10px; border-radius:6px; font-size:.8rem;">
+                Payment OK?
+              </span>
+              <span aria-hidden="true">→</span>
+              <span style="background:#DCFCE7; color:#16a34a;
+                           padding:4px 10px; border-radius:999px; font-size:.8rem; font-weight:600;">
+                Confirm order
+              </span>
+            </div>
+            <div style="margin-top:8px; padding-left:160px; font-size:.8rem; color:var(--muted);">
+              ↓ No
+            </div>
+            <div style="margin-top:4px; padding-left:148px;">
+              <span style="background:#FEE2E2; color:#dc2626;
+                           padding:4px 10px; border-radius:999px; font-size:.8rem; font-weight:600;">
+                Show error
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stakeholder interviews -->
+        <div class="card-surface p-4">
+          <h3>Stakeholder Interviews</h3>
+          <p class="sp-hint mb-3">
+            Before writing any requirements, BAs talk to the people who
+            will use or be affected by the system. These aren't casual
+            chats — they're structured conversations designed to uncover
+            the real need underneath the stated one.
+          </p>
+          <p class="sp-hint mb-2">
+            <strong style="color:var(--text);">The most important BA skill:</strong>
+          </p>
+          <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                      border-radius:var(--radius-sm); padding:14px 16px;
+                      font-size:.9rem; color:var(--text); font-style:italic;">
+            "But what does that actually mean in practice?"
+          </div>
+          <p class="sp-hint mt-3 mb-0">
+            Asked once, it clarifies. Asked five times in a row, it
+            uncovers requirements nobody knew existed.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Common pitfalls ── -->
+    <section aria-labelledby="pitfalls-heading" class="mb-5">
+      <h2 id="pitfalls-heading">Common BA pitfalls — good to know early</h2>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Gold-plating requirements
+            </div>
+            <p class="sp-hint mb-0">
+              Adding features nobody asked for because they seem like good
+              ideas. BAs document what's needed, not what's nice.
+              "Nice to have" belongs in a separate list, clearly labelled.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Ambiguous acceptance criteria
+            </div>
+            <p class="sp-hint mb-0">
+              "The system should respond quickly" is not acceptance criteria.
+              "The system should respond within 3 seconds" is. If two people
+              can interpret it differently — rewrite it.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Skipping the "so that"
+            </div>
+            <p class="sp-hint mb-0">
+              The benefit clause in a user story ("so that...") is the most
+              important part. It tells you <em>why</em> the feature exists.
+              Without it, you can't make good trade-off decisions later.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Assuming instead of asking
+            </div>
+            <p class="sp-hint mb-0">
+              When something is unclear, new BAs often fill the gap with
+              an assumption instead of asking. The assumption feels faster.
+              It almost always costs more time later.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BA self-check ── -->
+    <section aria-labelledby="selfcheck-heading" class="mb-5">
+      <h2 id="selfcheck-heading">Quick self-check — does BA fit you?</h2>
+      <div class="card-surface p-4">
+        <p class="sp-hint mb-3">These aren't requirements — just signals worth noticing:</p>
+        <ul class="check-list">
+          <li>You like turning messy ideas into clear plans</li>
+          <li>Writing simple stories and clear conditions sounds satisfying</li>
+          <li>You enjoy aligning different people around a shared understanding</li>
+          <li>Sketching a quick diagram to explain something feels natural</li>
+          <li>You ask "why?" more than most people around you</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          You don't need all five. Two or three is enough to explore further.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Navigation ── -->
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-between
+                align-items-start mb-5 pt-3"
+         style="border-top: 1px solid var(--line);">
+      <a href="index.html" class="btn-ghost">← Back to Overview</a>
+      <div class="d-flex gap-2 flex-wrap">
+        <a href="qa-basics.html" class="btn-ghost">Read QA Basics</a>
+        <a href="db-basics.html" class="btn-ghost">DBA Basics</a>
+        <a href="web-admin-basics.html" class="btn-ghost">Web Admin Basics</a>
+        <a href="micro-labs.html" class="btn-brand">Next: Micro-Labs →</a>
+      </div>
+    </div>
+
+  </div><!-- /.sp-wrap -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="footer" role="contentinfo">
+  <div class="container-wide">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Logon hear</title><!-- seeded typo from legacy -->
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Practice identifying and reporting login-related bugs in a realistic, intentionally flawed web form. Part of the GAP2IT Starter Pack.">
+<style>
+  /* Intentional contrast issue (fails AA on purpose) */
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;margin:0;background:#fdfdfd;color:#666}
+  header{background:#eaeaea;padding:10px}
+  .wrap{max-width:920px;margin:0 auto;padding:0 16px}
+  .panel{border:1px solid #ddd;border-radius:8px;margin:24px 0;padding:16px;background:#fff}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .col{flex:1 1 260px}
+  .btn{background:#dcdcdc;color:#666;border:0;padding:10px 14px;border-radius:8px;cursor:pointer}
+  a{color:#7f7f7f} /* low contrast */
+  .hint{font-size:.9rem;color:#888}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <strong>GAP2IT — Get a Job or Die Trying :)</strong> <!-- legacy branding text kept as defect -->
+    <!-- Clicking "Home" leads nowhere (broken) -->
+    <nav><a href="index.html">Home</a> <a href="mailto:enquiries@max-data.com">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Logon hear</h1> <!-- typo (seed) -->
+  <div class="panel">
+    <!-- Missing <form> action, method; poor semantics -->
+    <form id="login">
+      <!-- Missing accessible name for form region; missing error region -->
+
+      <div class="row">
+        <div class="col">
+          <!-- Missing <label>; placeholder-as-label anti-pattern -->
+          <input id="email" name="email" type="text" placeholder="Email*" autocomplete="off">
+        </div>
+        <div class="col">
+          <!-- INTENTIONAL: password is type="text" (not masked) -->
+          <input id="password" name="password" type="text" placeholder="Password*" autocomplete="off">
+        </div>
+      </div>
+
+      <!-- “Remember me?” not associated with control -->
+      <p>Remember me? <input id="remember" type="checkbox"></p>
+
+      <!-- Broken link (legacy “Registar” typo + 404 target) -->
+      <p class="hint">Don't have an account yet? <a href="/account/Registar">Registar as a new user</a></p>
+
+      <!-- Button submits but JS prevents default; also no validation -->
+      <button class="btn" id="submitBtn">Logon</button>
+    </form>
+  </div>
+
+  <!-- Content/UX anti-patterns -->
+  <p class="hint">Tip: If nothing happens, try again later.</p>
+  <p class="hint">© 2018. All Rights Reserved</p>
+</main>
+
+<script>
+  // Intentional functional problems:
+  // 1) Prevents submission, shows no error; 2) Misroutes when checkbox ticked
+  document.getElementById('submitBtn').addEventListener('click', function(e){
+    e.preventDefault(); // prevents form submit without feedback (seeded defect)
+    var email = document.getElementById('email').value.trim();
+    var pwd = document.getElementById('password').value.trim();
+    if (document.getElementById('remember').checked) {
+      // Broken route (404)
+      window.location.href = '/dashboard-home'; // nonexistent
+    } else {
+      // Silent failure: no message, no focus to invalid field
+      if (!email || !pwd) { /* do nothing intentionally */ }
+    }
+  });
+</script>
+
+<!--
+========================
+SEED LIST (Login page)
+========================
+• Typos: "Logon hear", "Registar" (legacy carry-over)  (ref: buggy legacy text)  [CITE]
+• Password not masked (type="text")
+• Missing labels; placeholders used as labels
+• No required attributes; no client-side validation; no error region (no aria-live)
+• Low-contrast link color; overall gray UI (contrast fail)
+• Broken "Home" link (#) and broken /account/Registar path
+• Broken remember-me route (/dashboard-home 404)
+• Form submit prevented with no feedback
+• Stale © 2018 footer date
+
+[CITE] Legacy inspirations: “Logon hear”, “Registar …” and bad contact/link patterns came from earlier MDS pages. 
+-->
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="What Web Administrators actually do at work — explained in plain English with real examples. A calm, practical introduction inside the free GAP2IT Starter Pack.">
+ <title>Web Admin Basics — What Web Administrators Actually Do | GAP2IT Starter Pack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Nav ── -->
+<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Starter Pack navigation">
+  <div class="container-wide d-flex align-items-center justify-content-between w-100">
+    <a class="navbar-brand me-4" href="/">GAP2IT</a>
+    <button class="navbar-toggler border-0 ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#spNav"
+            aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="spNav">
+      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
+                <li class="nav-item"><a class="nav-link px-2" href="index.html">Overview</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link px-2 dropdown-toggle fw-bold" href="#" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Role Basics</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="ba-basics.html">Business Analyst</a></li>
+            <li><a class="dropdown-item" href="qa-basics.html">Systems Tester (QA)</a></li>
+            <li><a class="dropdown-item" href="web-admin-basics.html" aria-current="page">Web Administrator</a></li>
+            <li><a class="dropdown-item" href="db-basics.html">Database Administrator</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-2" href="micro-labs.html">Micro-Labs</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="../next-steps.html">Next Steps</a></li>
+        <li class="nav-item ms-2"><a class="btn-brand" href="../apply.html">Apply</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="sp-wrap">
+
+    <!-- ── Breadcrumb ── -->
+    <nav aria-label="Breadcrumb" class="breadcrumb-soft pt-4">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <a href="index.html">Starter Pack</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="current">Web Administrator</span>
+    </nav>
+
+    <!-- ── Progress strip ── -->
+    <div class="progress-strip" role="navigation" aria-label="Your progress">
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Overview
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step active" aria-current="step">
+        <span class="ps-dot"></span> Role Basics
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Micro-Labs
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Next Steps
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Apply
+      </div>
+    </div>
+
+    <!-- ── Page header ── -->
+    <div class="sp-page-header">
+      <div class="eyebrow-pill mb-3">
+        <span class="dot" aria-hidden="true"></span>
+        Web Administration · 15 minute read
+      </div>
+      <h1>What Web Administrators actually do.</h1>
+      <p class="sp-lead">
+        Plain English. Real examples. A Web Administrator keeps websites and web applications running, secure and up to date — the person who makes sure the site is simply there when people need it.
+      </p>
+    </div>
+
+    <!-- ── One sentence ── -->
+    <section aria-labelledby="oneliner" class="mb-5">
+      <h2 id="oneliner">The one-sentence version</h2>
+      <div class="card-surface p-4"
+           style="border-left: 4px solid var(--brand); border-radius: 0 var(--radius) var(--radius) 0;">
+        <p style="font-size:1.1rem; font-weight:600; color:var(--text); margin:0; line-height:1.6;">
+          A Web Administrator keeps websites running, secure and up to date — so the public never has to think about whether they&rsquo;ll work.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── What they produce ── -->
+    <section aria-labelledby="produce" class="mb-5">
+      <h2 id="produce">What Web Administrators actually produce at work</h2>
+      <p class="sp-lead">
+        Good web administration is invisible. These are the outputs behind a site that just works.
+      </p>
+      <div class="grid mb-4">
+        <div class="card-surface p-4">
+          <h3>Site &amp; Server Configuration</h3>
+          <p class="sp-hint mb-3">The settings that decide how a site behaves — which address it answers to, how it handles traffic, what it&rsquo;s allowed to do. Written down and repeatable, not clicked together from memory.</p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:var(--brand-100); padding:8px 12px;
+                        font-weight:700; color:var(--brand);">
+              Site: public-website
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Address:</span>
+              <span>www.example.com.au</span>
+              <span style="font-weight:600; color:var(--text);">Secure connection:</span>
+              <span>On — certificate valid to 14 Mar</span>
+              <span style="font-weight:600; color:var(--text);">Redirects:</span>
+              <span>Old pages point to new ones</span>
+              <span style="font-weight:600; color:var(--text);">Last changed:</span>
+              <span>3 Dec, by A. Nguyen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Certificates &amp; Renewals</h3>
+          <p class="sp-hint mb-3">The padlock in a browser comes from a security certificate, and every certificate expires. Tracking renewal dates is a small job that prevents a very visible outage.</p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:#FEF3C7; padding:8px 12px;
+                        font-weight:700; color:var(--warn);">
+              Renewal tracker
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Site:</span>
+              <span>www.example.com.au</span>
+              <span style="font-weight:600; color:var(--text);">Expires:</span>
+              <span>14 Mar</span>
+              <span style="font-weight:600; color:var(--text);">Renew by:</span>
+              <span>14 Feb (one month early)</span>
+              <span style="font-weight:600; color:var(--text);">Owner:</span>
+              <span>Web Administrator</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Updates &amp; Patching</h3>
+          <p class="sp-hint mb-3">Software behind a website needs regular updates, many of them security fixes. A web admin plans them, tests them, and keeps a way back if something breaks.</p>
+          <ul class="check-list">
+            <li>Check what needs updating and why</li>
+            <li>Take a backup first</li>
+            <li>Apply the update away from the live site</li>
+            <li>Confirm the site still works, then release</li>
+          </ul>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Change Log &amp; Uptime Report</h3>
+          <p class="sp-hint mb-3">A simple record of what was changed, when and why — plus how often the site was available. When something goes wrong, the log answers the first question: &ldquo;what changed?&rdquo;</p>
+          <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                      border-radius:var(--radius-sm); padding:12px 14px;
+                      font-size:.85rem; color:var(--text); font-style:italic;">
+            &ldquo;If it&rsquo;s not documented, it didn&rsquo;t happen.&rdquo;
+          </div>
+          <p class="sp-hint mt-3 mb-0">The same habit that matters in testing matters here.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Day in the life ── -->
+    <section aria-labelledby="day" class="mb-5">
+      <h2 id="day">A day in the life</h2>
+      <div class="card-surface p-4">
+        <ul class="check-list">
+          <li><strong>8:30</strong> — check the site is up and nothing alarming came in overnight</li>
+          <li><strong>9:30</strong> — review a request to add a new section to the site — what does it need?</li>
+          <li><strong>11:00</strong> — apply a planned security update on the test site first</li>
+          <li><strong>12:30</strong> — lunch (the uptime alerts are on your phone)</li>
+          <li><strong>1:30</strong> — manage who can edit the site — add a new starter, remove someone who left</li>
+          <li><strong>3:00</strong> — look into a page that has become slow and find out why</li>
+          <li><strong>4:30</strong> — update the change log and check upcoming renewals</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          The job is mostly checking, updating and keeping records. The site going down is the exciting part — and good web admins make sure it rarely does.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Tools ── -->
+    <section aria-labelledby="tools" class="mb-5">
+      <h2 id="tools">Names you&rsquo;ll hear — good to know early</h2>
+      <p class="sp-hint mb-3">
+        You don&rsquo;t need to learn these now. Just recognise the names.
+      </p>
+      <div class="row g-2">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Web server
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              The software that delivers a website to visitors. Common ones are IIS, Apache and nginx.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              CMS
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Content Management System — a tool such as WordPress or SharePoint that lets people edit a site without writing code.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              DNS
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              The internet&rsquo;s address book. It connects a name like example.com.au to the server that holds the site.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              SSL / TLS certificate
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              What puts the padlock in the browser and keeps visitors&rsquo; connections private.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Hosting
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Where the site physically lives — a hosting company or a cloud provider such as Azure or AWS.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Accessibility
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Making sure people with disabilities can use the site. Often a legal requirement for Australian government sites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pitfalls ── -->
+    <section aria-labelledby="pitfalls" class="mb-5">
+      <h2 id="pitfalls">Common Web Admin pitfalls — good to know early</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Letting a certificate expire
+            </div>
+            <p class="sp-hint mb-0">
+              Browsers show visitors a scary warning and many will leave. Put every renewal date in a calendar, with a reminder well ahead.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Updating the live site first
+            </div>
+            <p class="sp-hint mb-0">
+              Test somewhere safe, take a backup, then release. &ldquo;It was only a small update&rdquo; is how long evenings begin.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Sharing one admin login
+            </div>
+            <p class="sp-hint mb-0">
+              When everyone uses the same account, nobody can tell who changed what. Give each person their own access.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Skipping the change log
+            </div>
+            <p class="sp-hint mb-0">
+              Six months later nobody remembers why a setting is the way it is. A one-line note now saves hours later.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Bridge to BA/QA ── -->
+    <section aria-labelledby="bridge" class="mb-5">
+      <h2 id="bridge">Where this meets BA and QA work</h2>
+      <div class="card-surface p-4"
+           style="border-color:var(--brand-100); background:var(--brand-50);">
+        <p class="sp-hint mb-0" style="font-size:.95rem;">
+          Every website has someone who keeps it running, and BAs and testers work with that person constantly — agreeing release dates, test environments and what &ldquo;done&rdquo; means. Understanding their world makes you better at either role, and the habits (precision, documentation, checking your work) are the same.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Self-check ── -->
+    <section aria-labelledby="selfcheck" class="mb-5">
+      <h2 id="selfcheck">Quick self-check — does web administration fit you?</h2>
+      <div class="card-surface p-4">
+        <p class="sp-hint mb-3">These aren't requirements — just signals worth noticing:</p>
+        <ul class="check-list">
+          <li>You like knowing that things are running properly</li>
+          <li>You&rsquo;re happy with routine checks and keeping tidy records</li>
+          <li>You stay calm when something stops working</li>
+          <li>You&rsquo;re curious how websites actually work behind the scenes</li>
+          <li>You&rsquo;re comfortable explaining technical things in plain language</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          You don't need all five. Two or three is enough to explore further.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Navigation ── -->
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-between
+                align-items-start mb-5 pt-3"
+         style="border-top: 1px solid var(--line);">
+      <a href="index.html" class="btn-ghost">← Back to Overview</a>
+      <div class="d-flex gap-2 flex-wrap">
+        <a href="db-basics.html" class="btn-ghost">Read DBA Basics too</a>
+        <a href="micro-labs.html#lab-web" class="btn-brand">Next: Try the lab →</a>
+      </div>
+    </div>
+
+  </div><!-- /.sp-wrap -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="footer" role="contentinfo">
+  <div class="container-wide">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

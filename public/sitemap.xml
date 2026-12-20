@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Root pages -->
+  <url><loc>https://gap2it.com/</loc></url>
+  <url><loc>https://gap2it.com/index.html</loc></url>
+  <url><loc>https://gap2it.com/program.html</loc></url>
+  <url><loc>https://gap2it.com/about.html</loc></url>
+  <url><loc>https://gap2it.com/faq.html</loc></url>
+  <url><loc>https://gap2it.com/contact.html</loc></url>
+  <url><loc>https://gap2it.com/apply.html</loc></url>
+  <url><loc>https://gap2it.com/free.html</loc></url>
+  <url><loc>https://gap2it.com/pathway-guide.html</loc></url>
+
+  <!-- Starter Pack pages -->
+  <url><loc>https://gap2it.com/starter-pack/index.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/ba-basics.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/qa-basics.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/db-basics.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/web-admin-basics.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/micro-labs.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/next-steps.html</loc></url>
+ <url><loc>https://gap2it.com/starter-pack/resume-interview.html</loc></url>
+
+
+  <!-- Buggy practice pages -->
+  <url><loc>https://gap2it.com/starter-pack/register-buggy.html</loc></url>
+  <url><loc>https://gap2it.com/starter-pack/login-buggy.html</loc></url>
+
+</urlset>

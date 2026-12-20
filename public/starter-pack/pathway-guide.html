@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://gap2it.com/starter-pack/pathway-guide.html">
+<title>GAP2IT Pathway Guide — A‑0.5 Orientation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A gentle, detailed orientation to GAP2IT — what BA/QA paths look like, what the 6–8 week program includes, artifacts you’ll produce, tools, portfolio, time, FAQ, and next steps.">
+<meta name="theme-color" content="#0b1220">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css"/>
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#content">Skip to content</a>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">GAP2IT</a>
+    <span class="navbar-text small text-white-50 ms-1 d-none d-sm-inline">Starter Pack</span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#spNav" aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="spNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="it-for-dummies.html">Beginner jumpstart</a></li>
+        <li class="nav-item"><a class="nav-link" href="ba-basics.html">BA basics</a></li>
+        <li class="nav-item"><a class="nav-link" href="qa-basics.html">QA basics</a></li>
+        <li class="nav-item"><a class="nav-link" href="micro-labs.html">Micro-labs</a></li>
+        <li class="nav-item"><a class="nav-link" href="../program.html">Program</a></li>
+        <li class="nav-item"><a class="nav-link" href="../apply.html">Apply</a></li>
+      </ul>
+      <div class="d-flex ms-lg-3">
+        <a class="btn btn-sm btn-brand nav-cta" href="../contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="content" class="sp-wrap">
+  <section class="sp-page-header">
+    <h1>Pathway guide <span class="sp-pill">A‑0.5</span></h1>
+    <p class="sp-lead">A gentle orientation to the GAP2IT journey — a bit more detail than the Starter Pack, still zero pressure. Use this page to decide whether to step into <strong>A0</strong>.</p>
+  </section>
+  <section class="card-surface p-4 mb-4" aria-label="Progress map">
+    <h2>You are here</h2>
+    <p class="sp-hint"><strong>Orientation chapter:</strong> Pathway guide (A-0.5).</p>
+    <p class="sp-hint mb-0">Big picture: Door → Starter Pack → Basics → Micro-labs → Next steps → A0 onboarding.</p>
+  </section>
+
+  <nav class="card-surface p-4 mb-4 sp-toc" role="navigation" aria-label="On this page">
+    <strong>Quick navigation:</strong>
+    <a href="#overview">Overview</a>
+    <a href="#ba-vs-qa">BA vs QA</a>
+    <a href="#tools">Tools</a>
+    <a href="#weeks">A‑series (Weeks 0–6)</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#time">Time & Commitment</a>
+    <a href="#ai">AI & Confidence</a>
+    <a href="#self-check">Self‑assessment</a>
+    <a href="#faq">FAQ</a>
+    <a href="#next">Next steps</a>
+  </nav>
+
+  <!-- 1) Overview -->
+  <section id="overview" class="card-surface p-4 mb-4" aria-labelledby="ovr-h">
+    <h2 id="ovr-h">1) Overview — Who we’re for & how it works</h2>
+    <p><strong>GAP2IT</strong> is a structured, human‑centred 6–8 week pathway into <em>Business Analysis (BA)</em> or <em>Quality Assurance (QA)</em>. It’s built for migrants, career‑changers, fresh grads, people returning to work, and anyone anxious about AI who wants clarity, practice, and confidence — without learning to code.</p>
+    <ul class="tight">
+      <li><strong>Clarity</strong> — understand BA/QA roles and how hiring works</li>
+      <li><strong>Practice</strong> — weekly labs and realistic simulations</li>
+      <li><strong>Evidence</strong> — artifacts you can show employers</li>
+      <li><strong>Support</strong> — rubric‑based feedback within 48 business hours</li>
+    </ul>
+    <p class="sp-hint">You learn how to work with AI as a tool — not compete against it.</p>
+  </section>
+
+  <!-- 2) BA vs QA -->
+  <section id="ba-vs-qa" class="card-surface p-4 mb-4" aria-labelledby="bvq-h">
+    <h2 id="bvq-h">2) BA vs QA — A clearer picture</h2>
+    <div class="grid">
+      <div>
+        <h3>Business Analysis (BA)</h3>
+        <ul class="tight">
+          <li>Turn messy ideas into <strong>user stories & acceptance criteria</strong></li>
+          <li>Sketch simple <strong>flows/wireframes</strong>; model states & rules</li>
+          <li>Capture <strong>non‑functional requirements</strong> (performance, A11y, security)</li>
+          <li>Maintain <strong>traceability</strong> (req → AC → UAT → evidence)</li>
+          <li>Align stakeholders; reduce ambiguity; make change safe</li>
+        </ul>
+        <p class="sp-hint">BA “golden rule”: if dev/test can misread your AC, make it clearer.</p>
+      </div>
+      <div>
+        <h3>Quality Assurance (QA)</h3>
+        <ul class="tight">
+          <li>Design <strong>test ideas/charters</strong> from AC & flows</li>
+          <li>Test <strong>UI, API, data</strong>; report <strong>defects</strong> with evidence</li>
+          <li>Re‑test fixes; support <strong>UAT</strong></li>
+          <li>Check <strong>non‑functional</strong> risks: accessibility, usability, performance</li>
+          <li>Provide <strong>clear, reproducible</strong> findings employers trust</li>
+        </ul>
+        <p class="sp-hint">QA “golden rule”: good QA finds inconsistencies — not just crashes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Tools -->
+  <section id="tools" class="card-surface p-4 mb-4" aria-labelledby="tls-h">
+    <h2 id="tls-h">3) Tools you’ll use (down‑to‑earth)</h2>
+    <ul class="tight">
+      <li><strong>Azure DevOps (ADO)</strong> — stories, tasks, test cases, status</li>
+      <li><strong>draw.io</strong> — quick flows & wireframes</li>
+      <li><strong>Postman</strong> (QA) — simple API checks</li>
+      <li><strong>Trello</strong> — light exercises & personal tracking</li>
+      <li><strong>Google Docs/Forms</strong> — submissions & reflections</li>
+      <li><strong>SQL basics</strong> (A5) — a few joins/queries for UAT/data checks</li>
+      <li><strong>Accessibility devtools</strong> — labels, focus, contrast checks</li>
+    </ul>
+    <p class="sp-hint">No complex installs to start. Everything runs in the browser.</p>
+  </section>
+
+  <!-- 4) A-series overview -->
+  <section id="weeks" class="card-surface p-4 mb-4" aria-labelledby="wks-h">
+    <h2 id="wks-h">4) Your A‑series at a glance (6 weeks)</h2>
+    <div class="grid">
+      <div>
+        <h3>Week 0 — <span class="kbd">A0</span> Orientation & Baseline</h3>
+        <ul class="tight">
+          <li>Tool links; quick primer quiz; expectations</li>
+          <li>Unlocks A1 after pass ≥ 70%</li>
+        </ul>
+
+        <h3>Week 1 — <span class="kbd">A1</span> Market‑Back Targeting</h3>
+        <ul class="tight">
+          <li>5–7 job ads → <strong>Job‑Ad Analysis</strong> + <strong>Gap Analysis</strong></li>
+          <li>Personal learning plan (4–6 bullets)</li>
+        </ul>
+
+        <h3>Week 2 — <span class="kbd">A2</span> Core Labs (diverge BA/QA)</h3>
+        <ul class="tight">
+          <li><strong>BA:</strong> stories + AC, wireframe, one A11y AC</li>
+          <li><strong>QA:</strong> test ideas + 2 defects using our template</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Week 3 — <span class="kbd">A3</span> SDLC & Traceability</h3>
+        <ul class="tight">
+          <li>Connect req → AC → UAT/Test → evidence</li>
+          <li>Safe exposure to dev cycle & boards</li>
+        </ul>
+
+        <h3>Week 4 — <span class="kbd">A4</span> Observe → Shadow → Lead</h3>
+        This is intentionally low‑risk — you’re gently stepping into realistic tasks.
+        <ul class="tight">
+          <li>BA: co‑draft questions; lead a small slice</li>
+          <li>QA: lead a focused test pass</li>
+        </ul>
+
+        <h3>Week 5 — <span class="kbd">A5</span> Data & UAT/Test</h3>
+        <ul class="tight">
+          <li>UAT scenarios, evidence, change logs</li>
+          <li>Basic SQL/readiness checks</li>
+        </ul>
+
+        <h3>Week 6 — <span class="kbd">A6</span> Doc Pack</h3>
+        <ul class="tight">
+          <li><strong>BA:</strong> FS/NFR/SRS excerpts + traceability</li>
+          <li><strong>QA:</strong> test report + A11y findings</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sp-hint">Portfolio & interviews run in parallel (lightly) in Weeks 4–6.</p>
+  </section>
+
+  <!-- 5) Portfolio -->
+  <section id="portfolio" class="card-surface p-4 mb-4" aria-labelledby="prf-h">
+    <h2 id="prf-h">5) What your portfolio can include</h2>
+    <div class="grid">
+      <div>
+        <h3>BA portfolio artifacts</h3>
+        <ul class="tight">
+          <li>3 user stories + clear AC (with one A11y AC)</li>
+          <li>Simple wireframe (PNG from draw.io)</li>
+          <li>Traceability snippet (req → AC → UAT)</li>
+          <li>Mini FS/NFR/SRS excerpt (A6)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>QA portfolio artifacts</h3>
+        <ul class="tight">
+          <li>2–3 defect tickets (our template)</li>
+          <li>Execution notes (screenshot or short doc)</li>
+          <li>A11y smoke findings</li>
+          <li>Concise test report (A6)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sp-hint">You’ll have tangible evidence employers can skim in minutes.</p>
+  </section>
+
+  <!-- 6) Time & commitment -->
+  <section id="time" class="card-surface p-4 mb-4" aria-labelledby="tm-h">
+    <h2 id="tm-h">6) Time & commitment</h2>
+    <ul class="tight">
+      <li><strong>4–7 hrs/week</strong> minimum; <strong>8–12 hrs/week</strong> ideal</li>
+      <li>Live sessions are optional; everything is async‑friendly</li>
+      <li>Feedback within <strong>48 business hours</strong>; re‑submissions welcome</li>
+      <li>Most learners feel interview‑ready in ~6–10 weeks of consistent work</li>
+    </ul>
+  </section>
+
+  <!-- 7) AI & confidence -->
+  <section id="ai" class="card-surface p-4 mb-4" aria-labelledby="ai-h">
+    <h2 id="ai-h">7) AI & confidence</h2>
+    <p>AI accelerates tasks; it does not replace human judgement. BA/QA roles rely on clarity, communication, reasoning, and context — exactly the skills you’ll practice here. We also teach you to use AI <em>as a tool</em> (for drafting ideas), then refine outputs into <strong>your own</strong> specific, testable artifacts.</p>
+    <p class="sp-hint">Rule of thumb: if your artifact could fit any project, make it more specific to <em>this</em> one.</p>
+  </section>
+
+  <!-- 8) Self-assessment -->
+  <section id="self-check" class="card-surface p-4 mb-4" aria-labelledby="sc-h">
+    <h2 id="sc-h">8) Self‑assessment (quick checklist)</h2>
+    <ul class="tight">
+      <li>I can commit at least 4–7 hours/week</li>
+      <li>I prefer clarity and structure over hype</li>
+      <li>I’m willing to ask “basic” questions early</li>
+      <li>I want to build artifacts I can show employers</li>
+      <li>I’m okay learning simple tools in the browser</li>
+      <li>I want a human‑centred, non‑coding path into tech</li>
+    </ul>
+    <p class="sp-hint">If most of these fit you, A0 will feel like home.</p>
+  </section>
+
+  <!-- 9) FAQ -->
+  <section id="faq" class="card-surface p-4 mb-4" aria-labelledby="fq-h">
+    <h2 id="fq-h">9) FAQ — Medium depth</h2>
+    <details>
+      <summary><strong>Do I need to code?</strong></summary>
+      <p>No. BA/QA are human‑centred roles. You’ll learn fundamentals, tools, and clear communication. (Automation is an optional booster later.)</p>
+    </details>
+    <details>
+      <summary><strong>Is English a barrier?</strong></summary>
+      <p>Not a blocker. We keep language simple and help you communicate clearly with templates, rubrics, and examples.</p>
+    </details>
+    <details>
+      <summary><strong>What if I’m anxious about AI?</strong></summary>
+      <p>Normal. We focus on skills AI doesn’t replace (clarity, analysis, testing judgement) and teach you to use AI safely as a helper.</p>
+    </details>
+    <details>
+      <summary><strong>What if I’ve been out of work?</strong></summary>
+      <p>Also normal. The program scaffolds confidence with tiny wins, then bigger artifacts.</p>
+    </details>
+    <details>
+      <summary><strong>Do you provide references?</strong></summary>
+      <p>We may, based on published criteria (attendance, artifact quality, mock interview performance, professionalism).</p>
+    </details>
+    <details>
+      <summary><strong>How quickly can I get a job?</strong></summary>
+      <p>It varies. Many committed learners feel interview‑ready in 6–10 weeks; timelines depend on effort, market, and prior experience.</p>
+    </details>
+  </section>
+
+  <!-- 10) Next steps -->
+  <section id="next" class="card-surface p-4 mb-4" aria-label="Next steps">
+    <strong class="d-block mb-2">Choose your next step — zero pressure:</strong>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn-brand" href="../apply.html">Apply to the program</a>
+      <a class="btn-ghost" href="index.html">Return to Starter Pack</a>
+      <a class="btn-ghost" href="../contact.html">Ask a question</a>
+      <a class="btn-ghost" href="next-steps.html">Next steps</a>
+    </div>
+    <p class="sp-hint mt-3 mb-0">Prefer a gentle start? We can email you a fuller sample lesson — just ask.</p>
+  </section>
+</main>
+
+<footer class="footer section-tight" role="contentinfo">
+  <div class="container">
+    <div class="small muted">© <span id="y"></span> GAP2IT • Privacy: we never share your details. We’ll help you make sense of the path.</div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
+

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="What Database Administrators (DBAs) actually do at work — explained in plain English with real examples. A calm, practical introduction inside the free GAP2IT Starter Pack.">
+ <title>DBA Basics — What Database Administrators Actually Do | GAP2IT Starter Pack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="starter-pack">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ── Nav ── -->
+<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Starter Pack navigation">
+  <div class="container-wide d-flex align-items-center justify-content-between w-100">
+    <a class="navbar-brand me-4" href="/">GAP2IT</a>
+    <button class="navbar-toggler border-0 ms-auto" type="button"
+            data-bs-toggle="collapse" data-bs-target="#spNav"
+            aria-controls="spNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="spNav">
+      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
+                <li class="nav-item"><a class="nav-link px-2" href="index.html">Overview</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link px-2 dropdown-toggle fw-bold" href="#" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Role Basics</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="ba-basics.html">Business Analyst</a></li>
+            <li><a class="dropdown-item" href="qa-basics.html">Systems Tester (QA)</a></li>
+            <li><a class="dropdown-item" href="db-basics.html" aria-current="page">Database Administrator</a></li>
+            <li><a class="dropdown-item" href="web-admin-basics.html">Web Administrator</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-2" href="micro-labs.html">Micro-Labs</a></li>
+        <li class="nav-item"><a class="nav-link px-2" href="../next-steps.html">Next Steps</a></li>
+        <li class="nav-item ms-2"><a class="btn-brand" href="../apply.html">Apply</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="sp-wrap">
+
+    <!-- ── Breadcrumb ── -->
+    <nav aria-label="Breadcrumb" class="breadcrumb-soft pt-4">
+      <a href="/">Home</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <a href="index.html">Starter Pack</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="current">Database Administrator</span>
+    </nav>
+
+    <!-- ── Progress strip ── -->
+    <div class="progress-strip" role="navigation" aria-label="Your progress">
+      <div class="ps-step done">
+        <span class="ps-dot"></span> Overview
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step active" aria-current="step">
+        <span class="ps-dot"></span> Role Basics
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Micro-Labs
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Next Steps
+      </div>
+      <div class="ps-line" aria-hidden="true"></div>
+      <div class="ps-step">
+        <span class="ps-dot"></span> Apply
+      </div>
+    </div>
+
+    <!-- ── Page header ── -->
+    <div class="sp-page-header">
+      <div class="eyebrow-pill mb-3">
+        <span class="dot" aria-hidden="true"></span>
+        Database Administration · 15 minute read
+      </div>
+      <h1>What Database Administrators actually do.</h1>
+      <p class="sp-lead">
+        Plain English. Real examples. DBA stands for Database Administrator — the person who keeps an organisation&rsquo;s data safe, fast and available.
+      </p>
+    </div>
+
+    <!-- ── One sentence ── -->
+    <section aria-labelledby="oneliner" class="mb-5">
+      <h2 id="oneliner">The one-sentence version</h2>
+      <div class="card-surface p-4"
+           style="border-left: 4px solid var(--brand); border-radius: 0 var(--radius) var(--radius) 0;">
+        <p style="font-size:1.1rem; font-weight:600; color:var(--text); margin:0; line-height:1.6;">
+          A Database Administrator makes sure the data a business depends on is safe, correct, quick to reach — and recoverable when something goes wrong.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── What they produce ── -->
+    <section aria-labelledby="produce" class="mb-5">
+      <h2 id="produce">What Database Administrators actually produce at work</h2>
+      <p class="sp-lead">
+        Most of the job is quiet, careful work that nobody notices — until the day it matters. These are the outputs that make that day survivable.
+      </p>
+      <div class="grid mb-4">
+        <div class="card-surface p-4">
+          <h3>Backup &amp; Recovery Plan</h3>
+          <p class="sp-hint mb-3">A written plan for how often data is copied, where the copies live, and how long it takes to get everything back. The plan matters less than whether it has been tested.</p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:var(--brand-100); padding:8px 12px;
+                        font-weight:700; color:var(--brand);">
+              Plan: Customer database
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Backup:</span>
+              <span>Full copy nightly, changes every 15 minutes</span>
+              <span style="font-weight:600; color:var(--text);">Stored:</span>
+              <span>Two locations, one off-site</span>
+              <span style="font-weight:600; color:var(--text);">Restore test:</span>
+              <span>Last done 12 Nov — took 38 minutes</span>
+              <span style="font-weight:600; color:var(--text);">Result:</span>
+              <span><span style="color:var(--ok); font-weight:700;">VERIFIED</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Access &amp; Permissions</h3>
+          <p class="sp-hint mb-3">Who can see what, and who can change what. A DBA decides this carefully — not everyone who asks for access should get it, and nobody needs more than their job requires.</p>
+          <div style="background:var(--surface-2); border:1px solid var(--line);
+                      border-radius:var(--radius-sm); overflow:hidden; font-size:.82rem;">
+            <div style="background:var(--brand-100); padding:8px 12px;
+                        font-weight:700; color:var(--brand);">
+              Access request #118
+            </div>
+            <div style="padding:10px 12px; display:grid;
+                        grid-template-columns:auto 1fr; gap:4px 12px; color:var(--muted);">
+              <span style="font-weight:600; color:var(--text);">Who:</span>
+              <span>Reporting analyst</span>
+              <span style="font-weight:600; color:var(--text);">Needs:</span>
+              <span>Read sales data</span>
+              <span style="font-weight:600; color:var(--text);">Granted:</span>
+              <span>Read-only, sales tables only</span>
+              <span style="font-weight:600; color:var(--text);">Not granted:</span>
+              <span>Customer personal details</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Performance Checks</h3>
+          <p class="sp-hint mb-3">When a report that took 5 seconds now takes 5 minutes, someone has to find out why. A DBA looks at which queries are slow and what would speed them up.</p>
+          <ul class="check-list">
+            <li>Find the slow query</li>
+            <li>Check whether it can use an index (like a book&rsquo;s index — a shortcut to the right page)</li>
+            <li>Test the fix away from live data first</li>
+            <li>Record what changed and what improved</li>
+          </ul>
+        </div>
+
+        <div class="card-surface p-4">
+          <h3>Change Scripts &amp; Runbooks</h3>
+          <p class="sp-hint mb-3">Database changes are written as scripts, reviewed, tested, then run in a planned order. A runbook is the step-by-step guide so anyone on the team can do routine tasks the same way.</p>
+          <div style="background:var(--brand-50); border:1px solid var(--brand-100);
+                      border-radius:var(--radius-sm); padding:12px 14px;
+                      font-size:.85rem; color:var(--text); font-style:italic;">
+            &ldquo;If only one person knows how to restore it, you don&rsquo;t have a recovery plan. You have a person.&rdquo;
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Day in the life ── -->
+    <section aria-labelledby="day" class="mb-5">
+      <h2 id="day">A day in the life</h2>
+      <div class="card-surface p-4">
+        <ul class="check-list">
+          <li><strong>8:30</strong> — check overnight backups and health alerts — did everything finish?</li>
+          <li><strong>9:30</strong> — review a developer&rsquo;s change script before it goes anywhere near live data</li>
+          <li><strong>11:00</strong> — investigate a slow report someone raised yesterday</li>
+          <li><strong>12:30</strong> — lunch (the monitoring watches the databases while you eat)</li>
+          <li><strong>1:30</strong> — access requests — approve, narrow down, or ask why</li>
+          <li><strong>3:00</strong> — write up how to do a routine task so it&rsquo;s not stuck in your head</li>
+          <li><strong>4:30</strong> — prepare tomorrow&rsquo;s planned change window</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          The job is mostly checking, reading, and being careful. The emergencies are the exciting part — and good DBAs work hard so there are few of them.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Tools ── -->
+    <section aria-labelledby="tools" class="mb-5">
+      <h2 id="tools">Names you&rsquo;ll hear — good to know early</h2>
+      <p class="sp-hint mb-3">
+        You don&rsquo;t need to learn these now. Just recognise the names.
+      </p>
+      <div class="row g-2">
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              SQL
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              The language used to ask a database questions and change what&rsquo;s in it. The single most useful skill to start with.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Relational database
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Data stored in connected tables, like linked spreadsheets. Most business systems use one.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              SQL Server &amp; Oracle
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Two widely used commercial database products, common in large organisations and government.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              PostgreSQL &amp; MySQL
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Popular open-source databases. Free to use, widely found in web applications.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Cloud databases
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Databases run by a cloud provider (Azure, AWS). The provider handles some of the machinery; a DBA still owns the data and the access.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="card-surface p-3 h-100">
+            <div style="font-weight:700; color:var(--text); font-size:.9rem; margin-bottom:4px;">
+              Monitoring
+            </div>
+            <p class="sp-hint mb-0" style="font-size:.82rem;">
+              Tools that watch database health and raise an alert before users notice a problem.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Pitfalls ── -->
+    <section aria-labelledby="pitfalls" class="mb-5">
+      <h2 id="pitfalls">Common DBA pitfalls — good to know early</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Backups nobody has tested
+            </div>
+            <p class="sp-hint mb-0">
+              A backup you&rsquo;ve never restored is a hope, not a plan. Good DBAs practise the restore on a schedule.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Making changes straight in live data
+            </div>
+            <p class="sp-hint mb-0">
+              Test first, away from live data, with a way to undo. The quickest fix is often the most expensive mistake.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Giving everyone full access
+            </div>
+            <p class="sp-hint mb-0">
+              It&rsquo;s easier in the moment and dangerous later. Grant the minimum a person needs to do their job.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-surface p-4 h-100">
+            <div style="font-size:.75rem; font-weight:700; letter-spacing:.05em;
+                        text-transform:uppercase; color:var(--danger); margin-bottom:8px;">
+              Pitfall
+            </div>
+            <div style="font-weight:700; color:var(--text); margin-bottom:6px;">
+              Keeping it all in your head
+            </div>
+            <p class="sp-hint mb-0">
+              If it isn&rsquo;t written down, it can&rsquo;t be repeated, reviewed or handed over. Document as you go.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Bridge to BA/QA ── -->
+    <section aria-labelledby="bridge" class="mb-5">
+      <h2 id="bridge">Where this meets BA and QA work</h2>
+      <div class="card-surface p-4"
+           style="border-color:var(--brand-100); background:var(--brand-50);">
+        <p class="sp-hint mb-0" style="font-size:.95rem;">
+          Databases sit underneath almost every system a BA specifies and a tester checks. A BA who understands what data is stored where writes better requirements; a tester who can look at the data directly finds problems others miss. If this page felt familiar, that overlap is why.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Self-check ── -->
+    <section aria-labelledby="selfcheck" class="mb-5">
+      <h2 id="selfcheck">Quick self-check — does database work fit you?</h2>
+      <div class="card-surface p-4">
+        <p class="sp-hint mb-3">These aren't requirements — just signals worth noticing:</p>
+        <ul class="check-list">
+          <li>You like keeping things in order and knowing where everything is</li>
+          <li>You&rsquo;d rather prevent a problem than fix it in a hurry</li>
+          <li>Careful, methodical work feels satisfying, not slow</li>
+          <li>You&rsquo;re comfortable being the person others rely on quietly</li>
+          <li>The idea of protecting important data matters to you</li>
+        </ul>
+        <p class="sp-hint mt-3 mb-0" style="font-style:italic;">
+          You don't need all five. Two or three is enough to explore further.
+        </p>
+      </div>
+    </section>
+
+    <!-- ── Navigation ── -->
+    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-between
+                align-items-start mb-5 pt-3"
+         style="border-top: 1px solid var(--line);">
+      <a href="index.html" class="btn-ghost">← Back to Overview</a>
+      <div class="d-flex gap-2 flex-wrap">
+        <a href="web-admin-basics.html" class="btn-ghost">Read Web Admin Basics too</a>
+        <a href="micro-labs.html#lab-dba" class="btn-brand">Next: Try the lab →</a>
+      </div>
+    </div>
+
+  </div><!-- /.sp-wrap -->
+</main>
+
+<!-- ── Footer ── -->
+<footer class="footer" role="contentinfo">
+  <div class="container-wide">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
+      <div class="d-flex gap-3">
+        <a href="../faq.html">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
