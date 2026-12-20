@@ -69,8 +69,9 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           install: false
-          start: npx vite preview --host 127.0.0.1 --port 4173 --strictPort
-          wait-on: curl --fail --retry 10 --retry-delay 1 --retry-connrefused http://127.0.0.1:4173/
+          start: npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
+          wait-on: http://127.0.0.1:4173/
+          wait-on-timeout: 60
 
   test-axe:
     needs: build
