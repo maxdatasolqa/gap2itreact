@@ -70,7 +70,7 @@ jobs:
         with:
           build: ""
           start: npx vite preview --host 127.0.0.1 --port 4173 --strictPort
-          wait-on: "http://127.0.0.1:4173"
+          wait-on: "http-get://127.0.0.1:4173"
 
   test-axe:
     needs: build
