@@ -1,10 +1,27 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-test('homepage has no automatically detectable WCAG A/AA violations', async ({ page }) => {
-  await page.goto('/');
-  await expect(page.locator('#hero-heading')).toBeVisible();
-  const results = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(results.violations).toEqual([]);
-});
+
+const pages = [
+  { name: 'Home', path: '/' },
+  { name: 'About', path: '/about.html' },
+];
+
+for (const pageInfo of pages) {
+  test(`${pageInfo.name} has no detectable accessibility violations`, async ({ page }) => {
+    await page.goto(pageInfo.path);
+
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+
+    const violations = results.violations.map(v => ({
+      id: v.id,
+      impact: v.impact,
+      description: v.description,
+      nodes: v.nodes.map(n => n.target),
+    }));
+
+    expect(violations).toEqual([]);
+
+  });
+}

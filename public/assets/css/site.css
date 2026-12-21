@@ -726,3 +726,93 @@ body.starter-pack section:target { scroll-margin-top: 90px; }
 .footer-cta p {
   color: #4b5563;
 }
+/* About page: introduction */
+.about-intro {
+  max-width: 600px;
+}
+
+/* About page: defining moment */
+.about-moment {
+  border-left: 4px solid var(--brand);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.about-moment-label {
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--brand);
+  margin-bottom: 10px;
+}
+
+.about-story-text {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.about-moment-quote {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.about-moment-note {
+  color: var(--muted);
+  font-size: .88rem;
+  margin: 0;
+}
+
+/* About page: story cards */
+.about-card-heading {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+/* About page: highlighted message */
+.about-highlight {
+  border-color: var(--brand-100);
+  background: var(--brand-50);
+}
+
+.about-highlight-title {
+  color: var(--text);
+  font-weight: 600;
+  font-size: .95rem;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.about-highlight-text {
+  color: var(--text);
+  font-size: .9rem;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* About page: principles */
+.about-principle-number {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--brand);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.about-principle-heading {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+/* About page: wider work */
+.about-story-text-last {
+  margin-bottom: 0;
+}
+.about-story-text {
+  color: var(--text);
+}

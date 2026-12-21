@@ -1,23 +1,8 @@
 export default function Home() {
   return (
     <>
-      <a className="skip-link" href="#main">Skip to content</a>
-      <nav className="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Main navigation">
-        <div className="container-wide d-flex align-items-center justify-content-between w-100">
-          <a className="navbar-brand me-4" href="/">GAP2IT</a>
-          <button className="navbar-toggler border-0 ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span className="navbar-toggler-icon" /></button>
-          <div className="collapse navbar-collapse flex-grow-0" id="mainNav">
-            <ul className="navbar-nav align-items-md-center gap-md-1 ms-auto">
-              <li className="nav-item"><a className="nav-link px-3" href="/about.html">About</a></li>
-              <li className="nav-item"><a className="nav-link px-3" href="/program.html">Program</a></li>
-              <li className="nav-item"><a className="nav-link px-3" href="/faq.html">FAQ</a></li>
-              <li className="nav-item"><a className="nav-link px-3" href="/contact.html">Contact</a></li>
-              <li className="nav-item ms-2"><a className="btn-brand" href="/free.html">Start Free</a></li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-      <main id="main">
+      
+      
         <section className="hero" aria-labelledby="hero-heading">
           <div className="container-narrow">
             <div className="eyebrow-pill"><span className="dot" aria-hidden="true" /> 240+ BA and QA roles on Seek Australia — this month</div>
@@ -80,12 +65,7 @@ export default function Home() {
           <p className="text-center mt-3 small muted">Not sure which door? Start with Door 1. You can always move faster once you're inside.</p>
         </div></section>
         <div className="footer-cta"><div className="container-narrow"><p>Not sure yet? That's completely fine. The Starter Pack is free, takes 20–40 minutes, and requires nothing from you except curiosity.</p><a href="/free.html" className="btn-brand">Start Free</a></div></div>
-      </main>
-      <footer className="footer" role="contentinfo"><div className="container-wide"><div className="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-        <div className="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
-        <div className="d-flex gap-3"><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/about.html">About</a></div>
-        <div className="footer-tagline">We teach the human skills AI can't replace.</div>
-      </div></div></footer>
+    
     </>
   );
 }
