@@ -1,7 +1,11 @@
+import PageMeta from "../components/PageMeta"
 export default function About() {
   return (
    <>
-
+<PageMeta
+  title="About GAP2IT — Practical IT careers, built from lived experience"
+  description="Learn about GAP2IT and its founder Max Yefremov, and how practical experience, portfolio evidence and career guidance help migrants and career changers pursue IT roles in Australia."
+/>
   <section className="hero" aria-labelledby="about-heading">
     <div className="container-narrow">
       <nav aria-label="Breadcrumb" className="breadcrumb-soft">
@@ -20,7 +24,7 @@ export default function About() {
         <span className="accent">who lived the journey.</span>
       </h1>
 
-     <p className="lead mt-3 mb-0 about-intro">
+     <p className="lead mt-3 mb-0 content-intro">
         GAP2IT exists because one person decided that figuring it out alone
         was a waste of human potential — and that the path he'd walked
         should be lit for the next person.
@@ -70,8 +74,8 @@ export default function About() {
         </div>
       </div>
 
-      <div className="card-surface p-4 mb-4 about-moment">
-       <div className="about-moment-label">
+      <div className="card-surface p-4 mb-4 content-card-accent">
+       <div className="content-card-accent-label">
           The moment that named this
         </div>
        <p className="about-story-text">
@@ -82,13 +86,13 @@ export default function About() {
        <p className="about-story-text">
           She shook her head.
         </p>
-        <p className="about-moment-quote">
+        <p className="content-card-accent-quote">
           "My girls are first and second wave immigrants. They or their
           parents speak with heavy accents like you do. They want to see
           YOU — with your scars and troubles. A person who made it
           DESPITE. Not because."
         </p>
-      <p className="about-moment-note">
+      <p className="content-card-accent-note">
           That's the brand. Not a tagline. An identity.
         </p>
       </div>
@@ -105,7 +109,7 @@ export default function About() {
       <div className="row g-3 mb-4">
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
-            <div className="about-card-heading">
+            <div className="content-card-heading">
               He built the resume tool before AI existed
             </div>
             <p className="sp-hint mb-0">
@@ -118,7 +122,7 @@ export default function About() {
         </div>
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
-          <div className="about-card-heading">
+          <div className="content-card-heading">
               He was checking accessibility before it was mandatory
             </div>
             <p className="sp-hint mb-0">
@@ -132,7 +136,7 @@ export default function About() {
         </div>
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
-           <div className="about-card-heading">
+           <div className="content-card-heading">
               He sat with Anya until her story changed
             </div>
             <p className="sp-hint mb-0">
@@ -145,7 +149,7 @@ export default function About() {
         </div>
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
-            <div className="about-card-heading">
+            <div className="content-card-heading">
               He forced Rajani to go to the interview
             </div>
             <p className="sp-hint mb-0">
@@ -158,11 +162,11 @@ export default function About() {
         </div>
       </div>
 
-     <div className="card-surface p-4 about-highlight">
-        <p className="about-highlight-title">
+     <div className="card-surface p-4 content-card-highlight">
+        <p className="content-card-highlight-title">
           He tells students: "You miss 100% of the shots you don't take."
         </p>
-       <p className="about-highlight-text">
+       <p className="content-card-highlight-text">
           He applies the same rule to GAP2IT. The program was ready
           when it was just him and a whiteboard. One real cohort validates it.
           The only thing that was ever missing was deciding it was
@@ -183,7 +187,7 @@ export default function About() {
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
             <div className="about-principle-number">01</div>
-            <div className="about-principle-heading">  Clarity first
+            <div className="content-card-subheading">  Clarity first
             </div>
             <p className="sp-hint mb-0">
               Define the role, then learn with purpose. Generic
@@ -195,7 +199,7 @@ export default function About() {
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
             <div className="about-principle-number">02</div>
-            <div className="about-principle-heading">  Practice over theory
+            <div className="content-card-subheading">  Practice over theory
             </div>
             <p className="sp-hint mb-0">
               Tools, tickets, test cases, artefacts. Real outputs
@@ -208,7 +212,7 @@ export default function About() {
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
            <div className="about-principle-number">03</div>
-            <div className="about-principle-heading">  Story matters
+            <div className="content-card-subheading">  Story matters
             </div>
             <p className="sp-hint mb-0">
               Your background is not a liability. Accounting,
@@ -221,7 +225,7 @@ export default function About() {
         <div className="col-md-6">
           <div className="card-surface p-4 h-100">
            <div className="about-principle-number">04</div>
-            <div className="about-principle-heading">
+            <div className="content-card-subheading">
               Coach, don't carry
             </div>
             <p className="sp-hint mb-0">

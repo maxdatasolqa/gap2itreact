@@ -115,8 +115,8 @@ jobs:
         with:
           name: temp-dist-${{ github.sha }}
           path: dist/
-      - name: Run Playwright homepage test
-        run: npx playwright test tests/home.spec.ts
+      - name: Run Playwright functional and metadata tests
+        run: npx playwright test tests/home.spec.ts tests/page-meta.spec.ts
 
   package-verified-build:
     needs: [build, test-cypress, test-axe, test-playwright]

@@ -1,4 +1,4 @@
-import { defineConfig, devices } from '@playwright/test';
+import test, { defineConfig, devices, expect } from '@playwright/test';
 export default defineConfig({
   testDir: './tests',
   testMatch: '**/*.spec.ts',

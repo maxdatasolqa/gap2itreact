@@ -816,3 +816,210 @@ body.starter-pack section:target { scroll-margin-top: 90px; }
 .about-story-text {
   color: var(--text);
 }
+.pricing-section {
+    background: #eef3fd;
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+  }
+
+  .pricing-section h2 {
+    margin-bottom: 0.5rem;
+  }
+
+  .pricing-section .subtitle {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1.75rem;
+    line-height: 1.6;
+  }
+
+  .pricing-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .pricing-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+  }
+
+  .pricing-card .icon {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  .pricing-card .card-text strong {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+
+  .pricing-card .card-text span {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.875rem;
+    color: #555;
+    line-height: 1.5;
+  }
+
+  .pricing-refund {
+    border-left: 3px solid #2563eb;
+    padding: 0.85rem 1rem;
+    background: #fff;
+    border-radius: 0 8px 8px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.875rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+
+  .pricing-refund strong {
+    color: #1a1a1a;
+    font-weight: 700;
+  }
+
+  .pricing-cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+    .pricing-note {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    color: #888;
+    text-align: center;
+    margin-top: 1rem;
+    line-height: 1.5;
+  }
+  /* =========================================
+   Shared content presentation
+   ========================================= */
+
+/* Constrained introductory text */
+.content-intro {
+  max-width: 600px;
+}
+
+.content-intro-wide {
+  max-width: 680px;
+}
+
+/* Reusable card headings */
+.content-card-heading {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.content-card-subheading {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+/* Highlighted cards */
+.content-card-highlight {
+  border-color: var(--brand-100);
+  background: var(--brand-50);
+}
+
+/* Cards with a branded left border */
+.content-card-accent {
+  border-left: 4px solid var(--brand);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+/* Emphasised inline text */
+.content-strong {
+  color: var(--text);
+}
+
+/* =========================================
+   Program page
+   ========================================= */
+
+.program-price-pill {
+  margin-top: 8px;
+}
+
+.program-method-symbol {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--brand);
+  margin-bottom: 8px;
+  letter-spacing: -.02em;
+}
+
+.program-method-result-symbol {
+  letter-spacing: normal;
+}
+
+.program-section-heading {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.program-week-row {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.program-week-number-container {
+  min-width: 68px;
+  text-align: center;
+}
+
+.program-week-label {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.program-week-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.program-week-title {
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.program-audience-note {
+  color: var(--muted);
+  font-size: .88rem;
+  font-style: italic;
+}
+
+.program-footer-cta {
+  margin-top: 2em;
+}
+/* Ensure readable text on highlighted cards */
+.content-card-highlight .check-list li {
+  color: var(--text);
+}
+.pricing-note {
+  color: var(--text);
+}

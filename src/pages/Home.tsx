@@ -1,8 +1,13 @@
+import PageMeta from "../components/PageMeta";
+
 export default function Home() {
   return (
     <>
-      
-      
+      <PageMeta
+        title="GAP2IT — Start where you are. Build real confidence."
+        description="GAP2IT helps migrants, career changers and people new to tech build practical skills, portfolio evidence and interview confidence for IT careers in Australia."
+      />
+
         <section className="hero" aria-labelledby="hero-heading">
           <div className="container-narrow">
             <div className="eyebrow-pill"><span className="dot" aria-hidden="true" /> 240+ BA and QA roles on Seek Australia — this month</div>
@@ -65,7 +70,7 @@ export default function Home() {
           <p className="text-center mt-3 small muted">Not sure which door? Start with Door 1. You can always move faster once you're inside.</p>
         </div></section>
         <div className="footer-cta"><div className="container-narrow"><p>Not sure yet? That's completely fine. The Starter Pack is free, takes 20–40 minutes, and requires nothing from you except curiosity.</p><a href="/free.html" className="btn-brand">Start Free</a></div></div>
-    
+
     </>
   );
 }

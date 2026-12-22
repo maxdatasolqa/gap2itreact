@@ -1,7 +1,7 @@
 {
   "main": [
     { "label": "About", "path": "/about.html", "type": "react" },
-    { "label": "Program", "path": "/program.html", "type": "legacy" },
+    { "label": "Program", "path": "/program.html", "type": "react" },
     { "label": "Job Hunting", "path": "/jobhunt.html", "type": "legacy" },
     { "label": "FAQ", "path": "/faq.html", "type": "legacy" },
     { "label": "Contact", "path": "/contact.html", "type": "legacy" },
