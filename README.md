@@ -1,75 +1,72 @@
-# React + TypeScript + Vite
+# GAP2IT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+GAP2IT is a practical IT career-readiness website helping migrants, career changers and people new to technology build the skills, evidence and confidence needed to pursue IT roles in Australia.
 
-Currently, two official plugins are available:
+The website provides free learning resources, career guidance,
+practical exercises and pathways into IT careers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Website:** https://gap2it.com
 
-## React Compiler
+**Staging:** http://gap2it.max-data.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology
 
-## Expanding the ESLint configuration
+- React
+- TypeScript
+- Vite
+- React Router
+- Bootstrap 5
+- GitHub Actions
+- Cypress
+- Playwright
+- axe-core
+- ESLint
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+The application is built and deployed as static files. No backend or Node.js runtime is required on the hosting server.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Getting started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerequisites
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Node.js 24
+- npm
 
+### Install dependencies
+
+```bash
+npm ci
+```
+### Run locally
+
+```bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### Build
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
 ```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## Licence
+
+GAP2IT is dedicated to the public domain under the
+[Creative Commons CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+public domain dedication.
+
+You are free to copy, modify, distribute, adapt and use the
+original code and educational materials for any purpose,
+including commercial use.
+
+No permission required. No attribution expected.
+
+Everything is provided **as is**, without warranties or guarantees.
+
+Third-party code, libraries, images and other materials remain
+subject to their respective licences.
