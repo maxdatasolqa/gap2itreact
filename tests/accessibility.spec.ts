@@ -7,6 +7,8 @@ const pages = [
   { name: 'Program', path: '/program.html' },
   { name: 'Contact', path: '/contact.html' },
   { name: 'FAQ', path: '/faq.html' },
+  { name: 'JobHunt', path: '/jobhunt.html' },
+  { name: 'Free', path: '/free.html' },
 
 ];
 

@@ -20,6 +20,14 @@ const pages = [
     path: '/faq.html',
     title: 'GAP2IT FAQ — IT careers, program fit, AI, and entry into IT',
   },
+   {
+    path: '/jobhunt.html',
+    title: 'Free job-hunting resources | Maxim Yefremov.',
+  },
+   {
+    path: '/free.html',
+    title: 'Free IT Career Starter Resources — No Login Required',
+  },
 ];
 
 for (const pageInfo of pages) {

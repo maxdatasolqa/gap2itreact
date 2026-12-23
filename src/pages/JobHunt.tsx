@@ -1,63 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free job-hunting resources: six things to know when looking for work in IT, ten resume fixes, interview basics and reference sheets. No signup, no email address.">
-  <title>Free job-hunting resources | Maxim Yefremov</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css">
-  <style>
-    .hunt h3 { font-size: 1.05rem; font-weight: 700; color: var(--text); margin: 2rem 0 .6rem; }
-    .hunt p, .hunt li { max-width: 680px; }
-    .hunt ol { padding-left: 1.2rem; }
-    .hunt ol li { margin-bottom: .75rem; }
-    .example { border-left: 3px solid var(--brand); background: var(--brand-50); padding: .75rem 1rem; border-radius: 0 8px 8px 0; max-width: 680px; margin: 1rem 0; }
-    .doc-list { list-style: none; padding: 0; margin: 0; }
-    .doc-list li { margin-bottom: 1rem; }
-    .doc-list a { font-weight: 700; }
-    .doc-list span { display: block; color: var(--muted); font-size: .92rem; }
-    .quickstart { max-width: 680px; }
-    .quick-list { list-style: none; padding: 0; margin: 0; }
-    .quick-list li { margin-bottom: .6rem; }
-    .quick-list li:last-child { margin-bottom: 0; }
-    .jump { font-size: .95rem; margin-top: 1.25rem; }
-    .jump a { margin-right: 1rem; }
-    .job-note { font-size: .9rem; color: var(--muted); line-height: 1.6; }
-  </style>
-</head>
-
-<body>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- Minimal header: no menu, no program links -->
-<nav class="navbar navbar-custom fixed-top" aria-label="Site">
-  <div class="container-wide d-flex align-items-center w-100">
-    <a class="navbar-brand" href="/">GAP2IT</a>
-  </div>
-</nav>
-
-<main id="main" style="padding-top:80px;">
-
-  <section class="hero" aria-labelledby="hunt-heading">
-    <div class="container-narrow">
+import PageMeta from "../components/PageMeta"
+export default function JobHunt() {
+  return (
+    <>
+     <PageMeta
+            title="Free job-hunting resources | Maxim Yefremov."
+            description="Free job-hunting resources: six things to know when looking for work in IT, ten resume fixes, interview basics and reference sheets. No signup, no email address."
+          />
+          <section className="hero" aria-labelledby="hunt-heading">
+    <div className="container-narrow">
       <h1 id="hunt-heading">Free job-hunting resources</h1>
-      <p class="lead mt-3 mb-0" style="max-width:620px;">
+     <p className="lead mt-3 mb-0 hunt-intro">
         Six things I&rsquo;d tell someone looking for work in IT, ten resume
         fixes and some interview basics. No signup, no email address. Take what
         helps and ignore the rest.
       </p>
-      <div class="card-surface p-4 mt-4 quickstart">
-        <div style="font-weight:700; color:var(--text); margin-bottom:.6rem;">Where to start</div>
-        <ul class="quick-list">
+      <div className="card-surface p-4 mt-4 quickstart">
+        <div className="quickstart-heading">Where to start</div>
+        <ul className="quick-list">
           <li><strong>Not getting interviews?</strong> Start with the <a href="#resume">resume checklist</a>.</li>
           <li><strong>Getting interviews but no offers?</strong> Start with <a href="#interviews">interview preparation</a>.</li>
           <li><strong>No commercial experience?</strong> Start with <a href="#build">building practical evidence</a>.</li>
           <li><strong>Not finding suitable vacancies?</strong> Look at <a href="#alerts">job alerts</a> and <a href="#graduate">graduate programs</a>.</li>
         </ul>
       </div>
-      <p class="jump">
+      <p className="jump">
         <a href="#six">Six things</a>
         <a href="#resume">Resume fixes</a>
         <a href="#interviews">Interview basics</a>
@@ -66,11 +32,11 @@
     </div>
   </section>
 
-  <section class="section hunt" aria-label="Resources">
-    <div class="container-narrow">
+  <section className="section hunt" aria-label="Resources">
+    <div className="container-narrow">
 
-      <!-- ===== Six things ===== -->
-      <h2 class="section-title" id="six">Six things I&rsquo;d tell someone looking for work in IT</h2>
+
+      <h2 className="section-title" id="six">Six things I&rsquo;d tell someone looking for work in IT</h2>
 
       <p>
         I&rsquo;ve spent years interviewing candidates, reviewing applications and
@@ -120,14 +86,14 @@
         Take three or four projects, successful or not. Both count. For each,
         prepare a short story:
       </p>
-      <ul class="check-list">
+      <ul className="check-list">
         <li><strong>The problem:</strong> what were you trying to solve?</li>
         <li><strong>Your contribution:</strong> what did you personally do?</li>
         <li><strong>The difficulty:</strong> what went wrong or surprised you?</li>
         <li><strong>The result:</strong> what happened, and what did you learn?</li>
       </ul>
       <p>Aim for about 90 seconds. For example:</p>
-      <p class="example">
+      <p className="hunt-example">
         I built a small application using .NET and SQL Server. It worked locally,
         but deployment failed because I&rsquo;d configured the database connection
         incorrectly. I investigated the logs, identified the configuration issue
@@ -150,7 +116,7 @@
         of them can run searches on a schedule and send you the results. Start
         with three or four searches, for example:
       </p>
-      <ul class="check-list">
+      <ul className="check-list">
         <li>Junior .NET Developer, Canberra</li>
         <li>Graduate Data Analyst, Australia</li>
         <li>Junior Azure Administrator, remote or hybrid</li>
@@ -177,7 +143,7 @@
         In the cover letter, skip the opening about being passionate, motivated
         and results-driven. Tell me something you&rsquo;ve done. For example:
       </p>
-      <p class="example">
+      <p className="hunt-example">
         I&rsquo;ve been learning SQL Server and recently built a database for a
         university project. I also practised backing it up and restoring it after
         deliberately breaking the application.
@@ -194,7 +160,7 @@
         programs for people without much commercial experience. They&rsquo;re
         competitive, but worth a look.
       </p>
-      <ul class="check-list">
+      <ul className="check-list">
         <li><strong>Australian Government:</strong> the <a href="https://www.apsjobs.gov.au/s/graduate-portal">APS Jobs graduate portal</a> lists the Australian Government Graduate Program streams, including Digital (ICT) and Data. Many agencies also run their own programs, for example <a href="https://www.dewr.gov.au/graduate-and-entry-level-programs/graduate-program/digital-including-ict-stream">DEWR&rsquo;s Digital stream</a>, <a href="https://www.servicesaustralia.gov.au/who-were-looking-for-national-graduate-program">Services Australia</a>, the <a href="https://www.ato.gov.au/about-ato/careers/entry-level-programs/the-ato-graduate-program/apply-for-the-graduate-program">ATO</a>, <a href="https://www.homeaffairs.gov.au/about-us/careers/graduate-program">Home Affairs</a> and <a href="https://www.dfat.gov.au/careers/dfat-aps-careers/graduate-program">DFAT</a>.</li>
         <li><strong>Consulting and technology:</strong> <a href="https://accenture.com/au-en/careers/diploma-careers">Accenture</a> (its Analyst Experience program also takes people with a TAFE diploma or a technology course), plus Deloitte, EY, KPMG and IBM. <a href="https://au.gradconnection.com/">SEEK Grad</a> lists current graduate roles from many employers in one place.</li>
       </ul>
@@ -228,8 +194,8 @@
         whether you want to work with them, too.
       </p>
 
-      <!-- ===== Resume ===== -->
-      <h2 class="section-title mt-5" id="resume">Your resume: ten things to fix this week</h2>
+
+      <h2 className="section-title mt-5" id="resume">Your resume: ten things to fix this week</h2>
       <p>These apply to any role, not just IT.</p>
       <ol>
         <li><strong>Replace the objective with a short summary.</strong> Two sentences: your background, the role you&rsquo;re after, and your strongest relevant skill.</li>
@@ -244,8 +210,8 @@
         <li><strong>Have someone read it aloud.</strong> Not to check spelling, but to hear whether it sounds like you. If they stumble, rewrite that sentence.</li>
       </ol>
 
-      <!-- ===== Interviews ===== -->
-      <h2 class="section-title mt-5" id="interviews">Interviews: the basics</h2>
+
+      <h2 className="section-title mt-5" id="interviews">Interviews: the basics</h2>
 
       <h3>&ldquo;Tell me about yourself&rdquo;</h3>
       <p>
@@ -260,7 +226,7 @@
         Questions that start &ldquo;Tell me about a time when&hellip;&rdquo; all have the
         same shape. Answer in four steps:
       </p>
-      <ul class="check-list">
+      <ul className="check-list">
         <li><strong>Situation:</strong> set the context briefly.</li>
         <li><strong>Task:</strong> what was your responsibility?</li>
         <li><strong>Action:</strong> what did <em>you</em> do, not the team?</li>
@@ -282,37 +248,33 @@
         second question.
       </p>
 
-      <!-- ===== Downloads ===== -->
-      <h2 class="section-title mt-5" id="downloads">Reference sheets to download</h2>
-      <ul class="doc-list">
+
+      <h2 className="section-title mt-5" id="downloads">Reference sheets to download</h2>
+      <ul className="doc-list">
         <li>
-          <a href="assets/docs/resume-wins.docx">10 R&eacute;sum&eacute; Wins (Word)</a>
+          <a href="/assets/docs/resume-wins.docx">10 R&eacute;sum&eacute; Wins (Word)</a>
           <span>The list above as a document you can keep.</span>
         </li>
         <li>
-          <a href="assets/docs/ado-quickref.docx">Azure DevOps quick reference (Word)</a>
+          <a href="/assets/docs/ado-quickref.docx">Azure DevOps quick reference (Word)</a>
           <span>Key concepts you&rsquo;ll meet in most Australian IT teams.</span>
         </li>
         <li>
-          <a href="assets/docs/a11y-smokecheck.docx">Accessibility quick check (Word)</a>
+          <a href="/assets/docs/a11y-smokecheck.docx">Accessibility quick check (Word)</a>
           <span>A starter checklist for testing web accessibility.</span>
         </li>
         <li>
-          <a href="assets/docs/ba-qa-quickref.docx">BA and QA quick reference (Word)</a>
+          <a href="/assets/docs/ba-qa-quickref.docx">BA and QA quick reference (Word)</a>
           <span>A one-page plain-English summary of what business analysts and testers do.</span>
         </li>
       </ul>
 
-      <p class="job-note mt-5 mb-0">
-        Made by Maxim Yefremov in Canberra. Free to use and share.<br>
+      <p className="job-note mt-5 mb-0">
+        Made by Maxim Yefremov in Canberra. Free to use and share.<br />
         Updated December 2026
       </p>
     </div>
   </section>
 
-</main>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-</html>
+    </>);
+}
