@@ -423,7 +423,7 @@ a:hover { color: var(--brand-600); text-decoration: underline; }
   color: var(--muted);
 }
 .check-list li::before {
-  content: "✓";
+  content: "\2713";
   color: var(--ok);
   position: absolute;
   left: 0;
@@ -1249,4 +1249,10 @@ body.starter-pack section:target { scroll-margin-top: 90px; }
 
 .free-stat-label-last {
   margin-bottom: 0;
+}
+.free-stat-number {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--brand);
+  line-height: 1.2;
 }

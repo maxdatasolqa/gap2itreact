@@ -106,15 +106,15 @@ export default function Free() {
         </div>
         <div className="col-md-5">
           <div className="card-surface p-4 text-center">
-            <div className="proof-num mb-1">20–40</div>
+            <div className="free-stat-number mb-1">20–40</div>
             <div className="free-stat-label">
               minutes to complete
             </div>
-            <div className="proof-num mb-1">0</div>
+            <div className="free-stat-number mb-1">0</div>
             <div className="free-stat-label">
               prior experience needed
             </div>
-            <div className="proof-num mb-1">5</div>
+            <div className="free-stat-number mb-1">5</div>
             <div className="free-stat-label">
               free resources to take away
             </div>
