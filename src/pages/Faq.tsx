@@ -1,86 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Answers to common questions about moving into BA or QA roles with GAP2IT — who it’s for, time commitment, AI concerns, tools used, costs, and how it differs from courses or bootcamps.">
- <title>GAP2IT FAQ — BA & QA careers, program fit, AI, and entry into IT</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css">
-</head>
-<body>
-
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- ── Nav ── -->
-<nav class="navbar navbar-expand-md navbar-custom fixed-top" aria-label="Main navigation">
-  <div class="container-wide d-flex align-items-center justify-content-between w-100">
-    <a class="navbar-brand me-4" href="/">GAP2IT</a>
-    <button class="navbar-toggler border-0 ms-auto" type="button"
-            data-bs-toggle="collapse" data-bs-target="#mainNav"
-            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse flex-grow-0" id="mainNav">
-      <ul class="navbar-nav align-items-md-center gap-md-1 ms-auto">
-        <li class="nav-item"><a class="nav-link px-3" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link px-3" href="program.html">Program</a></li>
-        <li class="nav-item"><a class="nav-link px-3 fw-bold" href="faq.html"
-            aria-current="page">FAQ</a></li>
-        <li class="nav-item"><a class="nav-link px-3" href="contact.html">Contact</a></li>
-        <li class="nav-item ms-2"><a class="btn-brand" href="/#choose">Start Free</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
-<main id="main" style="padding-top:80px;">
-
-  <!-- ── Hero ── -->
-  <section class="hero" aria-labelledby="faq-heading">
-    <div class="container-narrow">
-      <nav aria-label="Breadcrumb" class="breadcrumb-soft">
+import PageMeta from "../components/PageMeta"
+export default function Faq() {
+  return (
+   <>
+    <PageMeta
+    title="GAP2IT FAQ — IT careers, program fit, AI, and entry into IT"
+    description="Answers to common questions about moving into IT roles with GAP2IT — who it’s for, time commitment, AI concerns, tools used, costs, and how it differs from courses or bootcamps."
+    />
+    <section className="hero" aria-labelledby="faq-heading">
+    <div className="container-narrow">
+      <nav aria-label="Breadcrumb" className="breadcrumb-soft">
         <a href="/">Home</a>
-        <span class="sep" aria-hidden="true">›</span>
-        <span class="current">FAQ</span>
+        <span className="sep" aria-hidden="true">›</span>
+        <span className="current">FAQ</span>
       </nav>
 
-      <div class="eyebrow-pill">
-        <span class="dot" aria-hidden="true"></span>
+      <div className="eyebrow-pill">
+        <span className="dot" aria-hidden="true"></span>
         Honest answers
       </div>
 
       <h1 id="faq-heading">Frequently asked questions.</h1>
 
-      <p class="lead mt-3 mb-0" style="max-width:560px;">
+      <p className="lead mt-3 mb-0 contact-intro">
         If something isn't covered here, send us a message —
         we reply to every one.
-        <a href="contact.html">Contact us →</a>
+        <a href="/contact.html" className="faq-contact-link">Contact us →</a>
       </p>
     </div>
   </section>
 
-  <!-- ── FAQ sections ── -->
-  <section class="section section-alt" aria-labelledby="faq-about-heading">
-    <div class="container-narrow">
-<p class="section-label">Quick clarity</p>
-<h2 class="section-title" style="font-size:1.2rem;">
+  <section className="section section-alt" aria-labelledby="faq-overview-heading">
+    <div className="container-narrow">
+<p className="section-label">Quick clarity</p>
+<h2 className="section-title  faq-section-heading" id="faq-overview-heading">
   What GAP2IT is (and isn’t)
 </h2>
 
-<div class="mb-5">
+<div className="mb-5">
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>What is GAP2IT?</summary>
     <p>
-      GAP2IT is a structured pathway designed to help people move into IT roles 
+      GAP2IT is a structured pathway designed to help people move into IT roles
       in Australia — especially Business Analysis and Quality Assurance.
-      It focuses on clarity, fundamentals, real practice, and building 
+      It focuses on clarity, fundamentals, real practice, and building
       evidence you can actually use in interviews.
     </p>
   </details>
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>Is this a course?</summary>
     <p>
       Not really. It’s closer to a structured pathway that combines learning,
@@ -88,7 +56,7 @@
     </p>
   </details>
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>Is this AI-based learning?</summary>
     <p>
       No. AI is used only where useful as a support tool — the structure,
@@ -96,7 +64,7 @@
     </p>
   </details>
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>Is it a subscription model?</summary>
     <p>
       No. The Starter Pack is free, and the program itself runs in structured
@@ -104,7 +72,7 @@
     </p>
   </details>
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>Is this about building experience?</summary>
     <p>
       Partly. The program includes micro-labs and realistic practice tasks
@@ -113,7 +81,7 @@
     </p>
   </details>
 
-  <details class="mb-2">
+  <details className="mb-2">
     <summary>Is this interview preparation?</summary>
     <p>
       Interview preparation is part of it, but not the focus. Most of the work
@@ -123,15 +91,15 @@
   </details>
 
 </div>
-      <!-- About the program -->
-      <p class="section-label">About the program</p>
-      <h2 class="section-title" id="faq-about-heading" style="font-size:1.2rem;">
+
+      <p className="section-label">About the program</p>
+      <h2 className="section-title faq-section-heading" id="faq-about-heading" >
         The basics
       </h2>
 
-      <div class="mb-5">
+      <div className="mb-5">
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Who is this program for?</summary>
           <p>
             Migrants and new Australians building local evidence from scratch,
@@ -143,31 +111,31 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>How much does the program cost?</summary>
-          <p>
-           <p>The core program is <strong>$2,500</strong>. Payment plans are available — typically fortnightly across the program duration, 
+          <div>
+           <p>The core program is <strong>$2,500</strong>. Payment plans are available — typically fortnightly across the program duration,
             so the commitment stays manageable while you're building toward your first role.</p>
 
           <p>For context:</p>
 
-          <div class="comparison-row">
+          <div className="comparison-row">
             <span>Most bootcamps — $5,000 to $15,000, over 6–12 months</span>
             <span>A single career coach — $200 to $400 per hour</span>
             <span>A TAFE certificate — $3,000 to $8,000, 12 to 18 months</span>
-            <span class="highlight">GAP2IT — $2,500, 6–8 weeks, portfolio-first, built around getting hired</span>
+            <span className="highlight">GAP2IT — $2,500, 6–8 weeks, portfolio-first, built around getting hired</span>
           </div>
 
           <p>A small number of <strong>reduced-fee places</strong> are available each cohort for people who are genuinely the right fit but can't meet the full fee. If that's you, say so in your application — there's no awkward conversation required.</p>
 
-          <p>There's a <strong>full refund within the first week</strong> if it's not the right fit. No questions, no pressure. And if life happens after that point, we'll have that conversation one on one.</p>
-        
-          </p>
+          <p>*There's a <strong>full refund within the first week</strong> if it's not the right fit. No questions, no pressure. And if life happens after that point, we'll have that conversation one on one.</p>
+
+          </div>
         </details>
 
 
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Do I need prior IT experience?</summary>
           <p>
             No. Curiosity, consistency, and basic computer literacy are enough
@@ -177,7 +145,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>How is this different from a course or a bootcamp?</summary>
           <p>
             A course teaches you what to think. We give you situations to
@@ -189,17 +157,17 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>How long does the program take?</summary>
           <p>
-            The core program runs 6 weeks (Weeks 0–6). The premium option
-            adds a two-week simulation sprint (Weeks 7–8) for a total of
-            8 weeks. Both are designed around 2–3 hours of async work per
+            The core program includes an onboarding week (Week 0), followed by six weeks of structured learning (Weeks 1–6).
+            The premium option
+            adds a two-week simulation sprint (Weeks 7–8). Both are designed around 2–3 hours of async work per
             week plus two 90-minute live sessions.
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>How much time do I need each week?</summary>
           <p>
             Two live sessions of 90 minutes each, plus office hours, plus
@@ -210,7 +178,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>What tools will I use?</summary>
           <p>
             Azure DevOps (the most common project management tool in
@@ -220,18 +188,18 @@
           </p>
         </details>
 
-   
+
       </div>
 
-      <!-- The free stuff -->
-      <p class="section-label">The free Starter Pack</p>
-      <h2 class="section-title" id="faq-free-heading" style="font-size:1.2rem;">
+
+      <p className="section-label">The free Starter Pack</p>
+      <h2 className="section-title faq-section-heading" id="faq-free-heading" >
         Before you commit
       </h2>
 
-      <div class="mb-5">
+      <div className="mb-5">
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>What's in the free Starter Pack?</summary>
           <p>
             Business Analysis and Systems Testing explained in plain English,
@@ -242,7 +210,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Do I need to do the Starter Pack before applying?</summary>
           <p>
             No — but it's worth doing. It takes 20–40 minutes and gives you
@@ -251,7 +219,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>The Starter Pack says I can try the buggy pages — what are those?</summary>
           <p>
             Two deliberately broken web pages — a login page and a registration
@@ -265,15 +233,15 @@
 
       </div>
 
-      <!-- Results and integrity -->
-      <p class="section-label">Results and integrity</p>
-      <h2 class="section-title" id="faq-results-heading" style="font-size:1.2rem;">
+
+      <p className="section-label">Results and integrity</p>
+      <h2 className="section-title faq-section-heading" id="faq-results-heading">
         What you can expect
       </h2>
 
-      <div class="mb-5">
+      <div className="mb-5">
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Will I get a reference letter?</summary>
           <p>
             Not guaranteed, and not purchasable. Reference letters are
@@ -284,7 +252,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Can I get real project exposure?</summary>
           <p>
             Where possible, selected participants gain micro-exposure to
@@ -295,7 +263,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>What does "job-ready" actually mean?</summary>
           <p>
             It means you can walk into an interview with a portfolio of
@@ -309,15 +277,15 @@
 
       </div>
 
-      <!-- Common concerns -->
-      <p class="section-label">Common concerns</p>
-      <h2 class="section-title" id="faq-concerns-heading" style="font-size:1.2rem;">
+
+      <p className="section-label">Common concerns</p>
+      <h2 className="section-title  faq-section-heading" id="faq-concerns-heading">
         Things people worry about
       </h2>
 
-      <div class="mb-5">
+      <div className="mb-5">
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Will AI replace BA and QA roles before I even start?</summary>
           <p>
             AI is changing IT — that's real. But Business Analysts and
@@ -332,7 +300,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>I don't have local Australian experience — is this still for me?</summary>
           <p>
             This program was built specifically for that situation.
@@ -344,7 +312,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>I'm not in Australia — can I still join?</summary>
           <p>
             Yes. The program has worked for people in the US, Jamaica,
@@ -356,7 +324,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>Am I too old to switch careers into IT?</summary>
           <p>
             Every person we've placed came from somewhere different —
@@ -368,7 +336,7 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>I'm worried I'm not technical enough.</summary>
           <p>
             BA and QA are not developer roles. You are not expected to
@@ -380,10 +348,10 @@
           </p>
         </details>
 
-        <details class="mb-2">
+        <details className="mb-2">
           <summary>How do I apply?</summary>
           <p>
-            Fill out the short <a href="apply.html">application form</a>.
+            Fill out the short <a href="/apply.html">application form</a>.
             It takes about 5 minutes. We review within 24–48 hours and
             send a friendly onboarding email if it's a good fit.
             No essay questions — we're looking for genuine interest,
@@ -393,39 +361,20 @@
 
       </div>
 
-      <!-- Still have questions -->
-      <div class="card-surface p-4 text-center"
-           style="border-color:var(--brand-100); background:var(--brand-50);">
-        <div style="font-weight:700; color:var(--text); margin-bottom:8px;">
+
+    <div className="card-surface p-4 text-center content-card-highlight">
+        <div className="content-card-heading">
           Still have a question?
         </div>
-        <p style="color:var(--muted); font-size:.9rem; margin-bottom:16px;">
+       <p className="faq-response-note">
           Send us a message. We reply to every one — usually within
           24 hours, always without a sales pitch.
         </p>
-        <a href="contact.html" class="btn-brand">Get in touch</a>
+        <a href="/contact.html" className="btn-brand">Get in touch</a>
       </div>
 
     </div>
   </section>
-
-</main>
-
-<!-- ── Footer ── -->
-<footer class="footer" role="contentinfo">
-  <div class="container-wide">
-    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
-      <div class="footer-copy">© 2026 GAP2IT. All rights reserved.</div>
-      <div class="d-flex gap-3">
-        <a href="contact.html">Contact</a>
-        <a href="program.html">Program</a>
-        <a href="about.html">About</a>
-      </div>
-      <div class="footer-tagline">We teach the human skills AI can't replace.</div>
-    </div>
-  </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+    </>
+  );
+}

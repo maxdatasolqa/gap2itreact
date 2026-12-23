@@ -4,7 +4,10 @@ import AxeBuilder from '@axe-core/playwright';
 const pages = [
   { name: 'Home', path: '/' },
   { name: 'About', path: '/about.html' },
-   { name: 'Program', path: '/program.html' },
+  { name: 'Program', path: '/program.html' },
+  { name: 'Contact', path: '/contact.html' },
+  { name: 'FAQ', path: '/faq.html' },
+
 ];
 
 for (const pageInfo of pages) {

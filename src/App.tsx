@@ -3,6 +3,8 @@ import MainLayout from './layouts/MainLayout';
 import Home from './pages/Home';
 import About from './pages/About';
 import Program from './pages/Program';
+import Contact from './pages/Contact';
+import FAQ from './pages/Faq';
 
 export default function App() {
   return (
@@ -11,6 +13,8 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about.html" element={<About />} />
         <Route path="/program.html" element={<Program />} />
+        <Route path="/contact.html" element={<Contact />} />
+        <Route path="/faq.html" element={<FAQ />} />
       </Routes>
     </MainLayout>
   );

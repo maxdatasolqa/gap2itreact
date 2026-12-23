@@ -1023,3 +1023,69 @@ body.starter-pack section:target { scroll-margin-top: 90px; }
 .pricing-note {
   color: var(--text);
 }
+
+/* =========================================
+   Contact page
+   ========================================= */
+
+.contact-intro {
+  max-width: 560px;
+}
+
+.contact-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--brand-100);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.contact-email {
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.contact-check-list {
+  font-size: .88rem;
+}
+
+.contact-questions-heading {
+  font-size: 1.1rem;
+}
+
+.contact-question-title {
+  font-weight: 700;
+  color: var(--text);
+  font-size: .9rem;
+  margin-bottom: 4px;
+}
+
+.contact-question-answer {
+  font-size: .85rem;
+}
+
+/* =========================================
+   FAQ page
+   ========================================= */
+
+.faq-section-heading {
+  font-size: 1.2rem;
+}
+
+.faq-response-note {
+  color: var(--text);
+  font-size: .9rem;
+  margin-bottom: 16px;
+}
+.faq-contact-card {
+  /* Uses shared content-card-highlight styling */
+}
+.faq-contact-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-left:5px;
+}
